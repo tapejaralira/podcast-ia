@@ -91,3 +91,8 @@ Tamanho do banco de teste: **~2.000 caracteres** nos testes 1 a 5 (~605 + 445 + 
 
 **Resultado do Teste 7 (Tap, 2026-11-11):** a voz dentro de cada bloco ficou boa, mas **a passagem de um bloco/locutor para o outro não soa como diálogo natural**, e **marca no começo de uma fala destoa muito da fala anterior do outro**. Hipóteses: (1) o texto é "um bloco, um tema" em vez de resposta ao que o outro disse; (2) marca no início cria um corte; (3) blocos separados geram "tomadas" separadas. Ajustes a testar: marcas no meio/fim da fala; falas que **reagem diretamente** à anterior (retomam palavra, perguntam, completam); campo Style com instrução de ritmo ("conversa rápida, sem pausas longas"); e, no pipeline, geração **por bloco de conversa** (D11) em vez de fala a fala. Novo Teste 8 (conversa informal) no banco.
 
+## API (27/12/2026)
+
+- Programa: `fluxo/voz.py`. Um arquivo por trecho, dois locutores na mesma chamada, sem gerar de novo o que já existe.
+- A documentação lista 30 vozes prontas, com adjetivo. **Leda é "Youthful" (jovem)**: candidata à Tainá. Para o Iraí: Charon e Rasalgethi ("Informative"), Achird ("Friendly"), Zubenelgenubi ("Casual"). A página não informa o gênero; confirmar ouvindo.
+- Falta a chave do AI Studio para a primeira geração.
