@@ -1,4 +1,4 @@
-# 13 — Linha editorial (v0.1, em teste)
+# 13 — Linha editorial (v0.2, em teste)
 
 Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para o histórico, no fim. Quando houver conflito com o arquivo 01, vale este.
 
@@ -78,6 +78,31 @@ A Crítica teve só dois fins de semana na amostra; tratar como indício.
 
 **Leitura:** às 21h o dia está quase todo publicado. Capturar às 5h pega o mesmo dia mais o que saiu de madrugada, e deixa 2h30 para gerar, conferir e refazer. O domingo rende perto de metade de um dia útil.
 
+## 8. Fontes: resultado do teste (nuvem, 27/12/2026)
+
+A lista em vigor fica no `CLAUDE.md`. Teste por script; a ferramenta `WebFetch` só foi testada com sucesso no Portal do Holanda e em A Crítica, porque ainda não enxergava os sites recém-liberados.
+
+| Fonte | Página inicial | Feed | Matéria inteira | Uso |
+|---|---|---|---|---|
+| g1 Amazonas | não testada | sim, 100 itens | sim, no feed | principal |
+| Portal do Holanda | sim | não tem | sim | principal |
+| A Crítica | sim | sim, com páginas | sim | principal |
+| Portal do Marcos Santos | sim, do dia | 403 | sim | principal |
+| Diário da Capital | sim | parado em 2025 | sim | principal |
+| Prefeitura de Manaus | sim | sim | sim | oficial |
+| Agência Amazonas | sim | abandonado | sim | oficial |
+| FVS-RCP | sim | não tem | não testada | oficial |
+| Águas de Manaus | sim | sim | sim, no feed | oficial |
+| Amazonas Atual | 403 | sim, só resumo | não | pauta |
+| RealTime1 | 403 | 403 | não | fora |
+| Em Tempo | 403 | 403 | não | fora |
+| Google News | - | responde | - | fora: robots.txt proíbe o Claude |
+| D24am | 403 | 403 | não | fora: robots.txt proíbe o Claude |
+
+Sem fonte oficial direta para os desligamentos de energia; por ora vêm do Portal do Holanda.
+
 ## Histórico
+
+- **v0.2 (27/12/2026):** lista fixa de fontes e regra de fallback, a pedido do Tap, com o resultado dos testes.
 
 - **v0.1 (27/12/2026):** primeira versão, com as regras enviadas pelo Tap e o que se aprendeu no primeiro teste.

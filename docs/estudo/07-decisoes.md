@@ -42,3 +42,4 @@ Formato: **ID · data · decisão** — contexto, opções, escolha, motivo.
 | D36 | 2026-12-27 | **Rodar na nuvem com tarefa agendada do Claude Code**: Claude escreve o roteiro pela assinatura; scripts coletam, geram voz (Gemini) e montam. `claude -p` no Windows é plano B. Substituiria D25 (ver 12) | proposta |
 | D37 | 2026-12-27 | **Segunda a sábado; captura às 5h, publicação às 7h30 (Manaus)**; cada edição cobre desde a última captura. Mudaria D27 (5 dias) e D31 (corte às 21h). Medição em 13 | proposta |
 | D38 | 2026-12-27 | **Linha editorial viva em `13-linha-editorial.md`**, versionada e ajustada a cada teste | adotada |
+| D39 | 2026-12-27 | **Fontes e fallback fixos no `CLAUDE.md`**: 403 não se insiste, busca-se o fato em outro portal; D24am e Google News fora porque proíbem o Claude; trecho de busca é pauta, não fonte | adotada (pedido do Tap); exclusão do Google News a confirmar |
