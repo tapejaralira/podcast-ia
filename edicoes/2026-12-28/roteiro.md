@@ -42,9 +42,11 @@ Roteiro e vozes produzidos com inteligência artificial, a partir das fontes aci
 
 **Tainá:** Então, por garantia, guarda um baldinho.
 
+**Iraí:** Anotado. E agora a gente vai pro interior, que a Tainá trouxe uma história de show de Réveillon |ah, trouxe| que tá dando o que falar.
+
 ### N3 · noticias · serio
 
-**Tainá:** Agora, Iraí, uma conta que me deixou pensando. Coari está em emergência por causa da seca, |certo| e a prefeitura fechou dois shows pro Réveillon. Sabe por quanto?
+**Tainá:** Pois é, Iraí, é uma conta que me deixou pensando. Coari está em emergência por causa da seca, |certo| e a prefeitura fechou dois shows pra virada do ano. Sabe por quanto?
 
 **Iraí:** Lá vem. Quanto?
 
@@ -78,12 +80,12 @@ Roteiro e vozes produzidos com inteligência artificial, a partir das fontes aci
 2. som: vinheta de abertura (a trilha dela segue baixa sob a saudação)
 3. voz: A2 (um arquivo, ~20 s)
 4. som: vírgula sonora
-5. voz: N1 + N2 (um arquivo, ~62 s)
+5. voz: N1 + N2 (um arquivo, ~72 s)
 6. som: vírgula sonora
-7. voz: N3 (um arquivo, ~49 s)
+7. voz: N3 (um arquivo, ~50 s)
 8. som: vírgula sonora, com pausa maior antes
 9. voz: N4 (um arquivo, ~37 s)
 10. som: trilha de encerramento entra e segue baixa sob a despedida, sobe no fim e some
 11. voz: D1 (um arquivo, ~23 s)
 
-Cerca de 3.5 min de fala (530 palavras).
+Cerca de 3.7 min de fala (560 palavras).

@@ -11,6 +11,8 @@ HUMORES = {"serio", "neutro", "leve"}
 PARTES = ["abertura", "noticias", "despedida"]
 PASSAGENS = {"corte", "gancho", "vinheta"}
 LIMITE_DESCRICAO = 4000
+# expressões de passagem que cansam se repetidas no mesmo episódio
+PASSAGEM_FEITA = re.compile(r"mud(?:ar|ando) de assunto|pr[óo]xima not[íi]cia|e agora a gente vai|por falar (?:em|nisso)|vamos (?:pra|para a) pr[óo]xima", re.I)
 LIMITE_TRECHO = 450  # ~3 min; valor inicial, ajustar depois de ouvir
 VEICULOS = {"g1.globo.com": "g1 Amazonas", "portaldoholanda": "Portal do Holanda", "acritica.com": "A Crítica",
             "portalmarcossantos": "Portal do Marcos Santos", "diariodacapital": "Diário da Capital",
@@ -65,6 +67,8 @@ def conferir(r):
             avisos += [f"{onde}: frase com {len(x.split())} palavras" for x in re.split(r"[.!?]", limpo) if len(x.split()) > 32]
             if len(limpo.split()) > 75:
                 avisos.append(f"{onde}: fala longa, {len(limpo.split())} palavras; soa como leitura")
+    usadas = [m.lower() for b in r["blocos"] for f in b["falas"] for m in PASSAGEM_FEITA.findall(f["texto"])]
+    avisos += [f"passagem '{x}' usada {usadas.count(x)} vezes no episódio" for x in sorted(set(usadas)) if usadas.count(x) > 1]
     if marcas_total > falas_total / 2:
         avisos.append(f"{marcas_total} marcas em {falas_total} falas: exagero")
     return erros, avisos

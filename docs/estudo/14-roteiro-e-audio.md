@@ -17,6 +17,14 @@ Exemplo real: `edicoes/2026-12-28/roteiro.json`; versão de leitura em `roteiro.
 - Trecho com mais de ~450 palavras (3 min) gera aviso: a voz pode perder o ritmo.
 - A troca: se um trecho sair com defeito, refaz-se o trecho todo, e não uma notícia só.
 
+**Passagem falada (ideia do Tap, a testar):** na troca de assunto, um dos dois pode fazer a ponte antes da vírgula sonora. É opcional e varia:
+
+- **No fim da conversa**, chamando a seguinte: "agora a gente vai pro interior, que a Tainá trouxe uma história...".
+- **No começo da seguinte**, principalmente ao sair de uma séria: "deixa eu trazer uma coisa boa...".
+- **Nenhuma**, só o som.
+
+Regras: no máximo em metade das trocas; dizer algo sobre o que vem, em vez de fórmula ("vamos à próxima notícia"); não repetir a expressão no episódio nem copiar a da edição anterior; nunca no fim e no começo da mesma troca. O script avisa quando uma expressão se repete.
+
 ## Um arquivo, três resultados
 
 O Claude escreve `roteiro.json` uma vez, já com título, chamada e um resumo por notícia. Dele saem a voz, a montagem e a descrição. Tudo fecha junto, antes do áudio (D40).
