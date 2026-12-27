@@ -1,0 +1,83 @@
+# 13 — Linha editorial (v0.1, em teste)
+
+Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para o histórico, no fim. Quando houver conflito com o arquivo 01, vale este.
+
+**Situação:** o Tap achou o primeiro teste (`experimentos/boletim/2026-12-28.md`) satisfatório. Nada aqui é definitivo.
+
+## 1. O que entra, em ordem de prioridade (Tap)
+
+1. Utilidade pública, saúde, cortes e falhas de serviços (energia, água, segurança urbana).
+2. Bolso, emprego, comércio, trânsito, obras, infraestrutura do interior.
+3. Política com impacto direto e gasto público polêmico.
+4. Meio ambiente no dia a dia (ar, fumaça, queimadas, rios).
+5. Operações policiais de impacto público, sem violência.
+6. Histórias humanas e conquistas locais.
+7. Cultura pop, esporte local e agenda.
+8. Estágios e cursos: só menção curta.
+
+## 2. O que não entra
+
+- Violência, homicídio, acidente com morte, crime sexual, detalhe gráfico.
+- Comunicado burocrático ou propaganda de empresa.
+- Notícia que só faz sentido com foto ou vídeo.
+- Evento já encerrado ou prazo vencido.
+- Fato que não foi confirmado na página da fonte.
+
+## 3. Rigor
+
+- Ler a matéria inteira, nunca escrever só pelo título.
+- Todo nome, número e data precisa estar na fonte. Citar o veículo.
+- Previsão é previsão: "a empresa esperava terminar ontem", e não "o conserto terminou".
+- Em denúncia ou gasto público, dizer se o citado respondeu.
+- Comentário só com base no que a matéria traz.
+- Menor de idade: sem nome.
+
+## 4. Abertura
+
+- Efeméride do dia, com prioridade para o Brasil; de fora, só se for de relevância mundial.
+- Só entra com fonte conferida. Sem fato confirmado, abre direto na notícia.
+
+## 5. Texto falado
+
+- Texto contínuo, sem títulos nem cardápio, com transição entre os assuntos.
+- Números por extenso. Poucos números por notícia: os que ajudam o ouvinte.
+- Lista longa (ruas, vagas) vira resumo, com indicação de onde está a completa.
+- Sempre que couber, dizer o que o ouvinte pode fazer.
+- Pesado no começo ou no meio; fecha leve (D18).
+- Tamanho: cerca de 10 minutos, com folga (D27). O primeiro teste deu cerca de 6.
+
+## 6. Janela de notícias
+
+- Cada edição cobre **da última captura bem-sucedida até agora** (D32), por fonte.
+- Notícia já usada não volta, a não ser que haja fato novo, dito como atualização.
+- Sem edição num dia, a seguinte cobre o buraco sozinha.
+
+## 7. Periodicidade e horário (proposta, D37)
+
+**Segunda a sábado. Captura às 5h, publicação às 7h30 (Manaus).** A de segunda cobre de sábado às 5h até segunda às 5h.
+
+### Medição (27/12/2026)
+
+Horário de Manaus, sem previsão do tempo. g1: 23/11 a 20/12 (533 matérias, pela última atualização, que na amostra conferida quase sempre coincide com a publicação). Portal do Holanda, seção Amazonas: 26/11 a 20/12 (419). A Crítica, site inteiro: 11 a 20/12 (390).
+
+| Fonte | Já publicado às 18h | às 21h | Entre 21h e 5h, por dia | Pico |
+|---|---|---|---|---|
+| g1 Amazonas | 80% | 95% | 1,2 | 8h–11h e 13h–14h |
+| Portal do Holanda | 76% | 90% | 1,8 | 6h (15%) |
+| A Crítica | 82% | 96% | 1,9 | 8h e 16h |
+
+Média de matérias por dia:
+
+| Fonte | Seg a sex | Sábado | Domingo |
+|---|---|---|---|
+| g1 Amazonas | 21,5 | 14,2 | 11,2 |
+| Portal do Holanda | 18 | 12,8 | 13,2 |
+| A Crítica | 48 | 29 | 22 |
+
+A Crítica teve só um fim de semana e meio na amostra; tratar como indício.
+
+**Leitura:** às 21h o dia está quase todo publicado. Capturar às 5h pega o mesmo dia mais o que saiu de madrugada, e deixa 2h30 para gerar, conferir e refazer. O domingo rende perto de metade de um dia útil.
+
+## Histórico
+
+- **v0.1 (27/12/2026):** primeira versão, com as regras enviadas pelo Tap e o que se aprendeu no primeiro teste.

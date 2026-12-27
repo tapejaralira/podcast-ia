@@ -18,7 +18,7 @@ Viável em princípio. Peça central: **tarefa agendada do Claude Code na nuvem*
 | API do Gemini alcançável daqui | **sim** (respondeu HTTP, sem liberar nada); geração de voz ainda não testada | teste em 27/12 |
 | ffmpeg e Python na máquina | sim | teste em 27/12 |
 | g1 Amazonas (RSS) | **funciona**: 100 itens com data, 73 nas últimas 24 h | T1 em 27/12, rede liberada pelo Tap |
-| Portal do Holanda | **abre**; alguns horários aparecem adiantados em relação à hora de Manaus, então usar `visto_em` (D32) | T1 em 27/12 |
+| Portal do Holanda | **abre**; os horários vêm em UTC (4 h à frente de Manaus), basta converter | T1 em 27/12 |
 | A Crítica | **abre**; em /manaus a mais recente era de 24/12 | T1 em 27/12 |
 | D24am | **recusa** (HTTP 403) e o robots.txt proíbe os robôs do Claude. **Fica fora** | T1 em 27/12 |
 | Leitura do g1 pela ferramenta WebFetch | recusada ("unable to fetch from g1.globo.com"), motivo diferente dos demais; liberar a rede pode não resolver | teste em 27/12 |
