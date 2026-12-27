@@ -84,8 +84,21 @@ Fontes: [preços](https://aistudio.google.com/docs/pricing), [geração de fala]
 - **No feed atual (Spotify for Creators), não.** Não achei API pública de envio; há um [pedido de usuários](https://community.spotify.com/forum/en/discussion/7563093/public-creator-api-mcp-server-for-spotify-for-creators-publish-episodes-manage-shows-read-analy) para que ela exista. Só envio manual pelo site ou app, ou ferramenta não oficial que imita cliques, que descartamos por ser frágil.
 - **Caminho proposto (D41): feed próprio.** O fluxo grava o mp3 e atualiza o `feed.xml`; Spotify e os demais leem o feed sozinhos.
 - **Sem perder o programa atual:** o Spotify oferece [redirecionamento do feed](https://support.spotify.com/us/creators/article/switching-away-from-spotify-for-creators-with-a-301-redirect/) para o novo endereço. É feito pelo site, pode levar até 7 dias, e a conta antiga deve ficar ao menos uma semana depois disso. Vídeos não migram.
-- **Onde guardar os mp3 (a confirmar na fonte oficial):** Cloudflare R2, que segundo [terceiros](https://dev.to/johalputt/ghost-for-podcasting-a-data-backed-analysis-1k8m) tem 10 GB grátis e não cobra tráfego. A ~10 MB por episódio, seriam uns mil episódios.
+- **Onde guardar os mp3:** Cloudflare R2: 10 GB grátis por mês e sem cobrança de tráfego ([preços oficiais](https://developers.cloudflare.com/r2/pricing/)). A ~10 MB por episódio, seriam uns mil episódios.
 - **Requisito:** a hospedagem precisa aceitar download parcial (byte-range), exigido pela Apple.
 - **Ordem:** feed novo com um episódio de teste → conferir nos aplicativos → só então redirecionar o antigo. Até lá, publicação manual.
 
 Fontes lidas por resultado de busca, não na página completa.
+
+### Cadastro do feed nas plataformas (uma vez só)
+
+| Plataforma | Como | Observação |
+|---|---|---|
+| Spotify | Spotify for Creators, programa hospedado em outro lugar; código enviado ao [e-mail do feed](https://support.spotify.com/us/creators/article/adding-your-email-address-to-your-rss-feed/) | se usar o redirecionamento, o programa atual é mantido |
+| Apple Podcasts | [Podcasts Connect, "Add a show with an RSS feed"](https://podcasters.apple.com/support/submit-a-show) | capa de 1400 a 3000 px; servidor com HEAD e byte-range |
+| YouTube | [Studio, Novo podcast, Enviar feed RSS](https://support.google.com/youtube/answer/13525207) | [disponível no Brasil](https://support.google.com/youtube/answer/14106258); gera vídeo com a capa; os primeiros entram como privados |
+
+**Unir ou recomeçar:** recomendado manter o programa atual por redirecionamento e deixar os 9 episódios antigos fora do feed novo. Testar antes que eles somem como esperado. Alternativa: programa novo do zero.
+
+**Endereço próprio:** usar um domínio nosso no feed, para trocar de hospedagem sem recadastrar nada.
+
