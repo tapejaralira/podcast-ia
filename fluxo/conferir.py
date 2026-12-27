@@ -8,7 +8,13 @@ import json, re, sys
 from pathlib import Path
 
 HUMORES = {"serio", "neutro", "leve"}
-SONS = {"abertura", "virgula", "encerramento"}
+PARTES = ["abertura", "noticias", "despedida"]
+PASSAGENS = {"corte", "gancho", "vinheta"}
+LIMITE_DESCRICAO = 4000
+VEICULOS = {"g1.globo.com": "g1 Amazonas", "portaldoholanda": "Portal do Holanda", "acritica.com": "A Crítica",
+            "portalmarcossantos": "Portal do Marcos Santos", "diariodacapital": "Diário da Capital",
+            "manaus.am.gov.br": "Prefeitura de Manaus", "agenciaamazonas": "Agência Amazonas", "fvs.am": "FVS-RCP",
+            "aguasdemanaus": "Águas de Manaus"}
 MARCAS = {"breath", "laugh", "chuckle", "sigh", "gasp"}  # vocabulário curto (D34)
 LIDAS = {"UEA", "UFAM"}  # siglas que a voz já lê bem; as demais vão escritas como se fala
 
@@ -16,16 +22,20 @@ LIDAS = {"UEA", "UFAM"}  # siglas que a voz já lê bem; as demais vão escritas
 def conferir(r):
     erros, avisos, falas_total, marcas_total = [], [], 0, 0
     nomes = set(r["vozes"])
-    for n, p in enumerate(r["sequencia"], 1):
-        if p["tipo"] == "som":
-            if p["nome"] not in SONS:
-                erros.append(f"parte {n}: som desconhecido '{p['nome']}'")
-            continue
+    ordem = [PARTES.index(b["parte"]) for b in r["blocos"]]
+    if ordem != sorted(ordem) or set(ordem) != {0, 1, 2}:
+        erros.append("as partes devem ser abertura, notícias e despedida, nessa ordem")
+    if len(descricao(r)) > LIMITE_DESCRICAO:
+        erros.append(f"descrição com {len(descricao(r))} caracteres; máximo {LIMITE_DESCRICAO}")
+    citadas = {nome_da_fonte(u) for b in r["blocos"] if b["parte"] == "noticias" for u in b.get("fontes", [])}
+    fim = " ".join(f["texto"] for b in r["blocos"] if b["parte"] == "despedida" for f in b["falas"]).replace("g um", "g1")
+    erros += [f"despedida não cita a fonte {c}" for c in sorted(citadas) if c not in fim]
+    for p in r["blocos"]:
         b = p["id"]
-        if p["humor"] not in HUMORES:
-            erros.append(f"{b}: humor '{p['humor']}' inválido")
-        if p.get("noticia", True) and not p.get("fontes"):
-            erros.append(f"{b}: notícia sem fonte")
+        if p["humor"] not in HUMORES or p["passagem"] not in PASSAGENS:
+            erros.append(f"{b}: humor ou passagem inválidos")
+        if p["parte"] == "noticias" and not (p.get("fontes") and p.get("resumo")):
+            erros.append(f"{b}: notícia sem fonte ou sem resumo")
         for k, f in enumerate(p["falas"], 1):
             onde, t = f"{b}, fala {k} ({f['quem']})", f["texto"]
             falas_total += 1
@@ -52,19 +62,44 @@ def conferir(r):
     return erros, avisos
 
 
+def montagem(r):
+    """Decide os sons por regra, a partir da parte e da passagem de cada bloco. A IA não escolhe som."""
+    L, ant = [], None
+    for b in r["blocos"]:
+        if b["passagem"] == "vinheta":
+            L.append("som: vinheta de abertura (a trilha dela segue baixa sob a saudação e some antes da 1ª notícia)")
+        elif ant and b["parte"] == "despedida":
+            L.append("som: trilha de encerramento entra baixa sob a despedida, sobe no fim e some")
+        elif ant and b["passagem"] == "gancho":
+            L.append("pausa curta: 0,4 s, sem som")
+        elif ant and ant["parte"] == "noticias":
+            L.append("vírgula sonora" + (", com pausa maior antes" if ant["humor"] == "serio" and b["humor"] == "leve" else ""))
+        L.append(f"voz: {b['id']}")
+        ant = b
+    return L
+
+
+def nome_da_fonte(u):
+    return next((n for d, n in VEICULOS.items() if d in u), re.sub(r"https?://(www\.)?([^/]+).*", r"\2", u))
+
+
+def descricao(r):
+    """Texto do episódio nas plataformas. Os links vêm dos blocos, nunca são digitados."""
+    L = [r["chamada"], "", "Nesta edição:"]
+    for b in r["blocos"]:
+        if b["parte"] == "noticias":
+            L.append(f"- {b['resumo']}. " + " | ".join(f"{nome_da_fonte(u)}: {u}" for u in b["fontes"]))
+    return "\n".join(L + ["", "Roteiro e vozes produzidos com inteligência artificial, a partir das fontes acima."])
+
+
 def leitura(r):
-    L, palavras = [f"# {r['titulo']}", "", f"Edição de {r['edicao']}", ""], 0
-    for p in r["sequencia"]:
-        if p["tipo"] == "som":
-            L += [f"*[{p['nome']}]*", ""]
-            continue
-        L += [f"## {p['id']} · {p['humor']}", ""]
-        for f in p["falas"]:
+    L, palavras = [f"# {r['titulo']}", "", "## Descrição do episódio", "", descricao(r), "", "## Texto", ""], 0
+    for b in r["blocos"]:
+        L += [f"### {b['id']} · {b['parte']} · {b['humor']}", ""]
+        for f in b["falas"]:
             L += [f"**{f['quem']}:** {f['texto']}", ""]
             palavras += len(f["texto"].split())
-        L += [f"Fonte: {u}" for u in p.get("fontes", [])] + [""]
-    L.insert(3, f"Cerca de {palavras / 150:.1f} min ({palavras} palavras)")
-    return "\n".join(L)
+    return "\n".join(L + ["## Montagem", ""] + [f"{n}. {x}" for n, x in enumerate(montagem(r), 1)] + ["", f"Cerca de {palavras / 150:.1f} min de fala ({palavras} palavras).", ""])
 
 
 if __name__ == "__main__":

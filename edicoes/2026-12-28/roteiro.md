@@ -1,28 +1,32 @@
-# 28/12 - Falta de luz em bairros de Manaus, shows em Coari e livros que mudam vidas
+# 28/12 - Falta de luz em Manaus, shows de R$ 2,4 milhões em Coari e livros no Alvorada
 
-Edição de 2026-12-28
-Cerca de 3.4 min (509 palavras)
+## Descrição do episódio
 
-## B0 · leve
+Tem desligamento de energia em nove bairros de Manaus, um Réveillon milionário em cidade em emergência e uma biblioteca que nasceu de doação. Aperte o play!
+
+Nesta edição:
+- Dezesseis desligamentos de energia programados para esta segunda; o Japiim é o bairro com mais trechos. Portal do Holanda: https://www.portaldoholanda.com.br/amazonas/parada-programada-nesta-segunda-veja-os-bairros-de-manaus-e-as-cidades-do-am-na-lista
+- Adutora vazou na Avenida Cosme Ferreira e pode afetar a água em bairros próximos, no Coroado. g1 Amazonas: https://g1.globo.com/am/amazonas/noticia/2026/12/27/adutora-rompe-na-avenida-cosme-ferreira-e-pode-afetar-abastecimento-de-agua-na-zona-leste-de-manaus.ghtml
+- Em emergência pela seca, Coari contrata shows de Réveillon por R$ 2,4 milhões. g1 Amazonas: https://g1.globo.com/am/amazonas/noticia/2026/12/27/em-emergencia-por-estiagem-coari-contrata-calcinha-preta-e-raca-negra-por-r-24-milhoes.ghtml
+- Biblioteca com mais de 500 livros doados chega ao centro socioeducativo feminino, no Alvorada. A Crítica: https://www.acritica.com/educacao/sejusc-inaugura-minibiblioteca-com-mais-de-500-livros-em-manaus/
+
+Roteiro e vozes produzidos com inteligência artificial, a partir das fontes acima.
+
+## Texto
+
+### A1 · abertura · leve
 
 **Tainá:** Iraí, tu sabe o que aconteceu num vinte e oito de dezembro, |hum| lá em mil oitocentos e noventa e cinco? Uns irmãos franceses cobraram ingresso pra mostrar uns filminhos no subsolo de um café.
 
 **Iraí:** Ah, os Lumière! |isso| Foi o começo do cinema, né? E a gente segue pagando ingresso até hoje. <chuckle>
 
-Fonte: https://www.history.com/this-day-in-history/December-28/first-commercial-movie-screened
-
-*[abertura]*
-
-## B1 · neutro
+### A2 · abertura · neutro
 
 **Tainá:** Bom dia! Hoje é segunda-feira, vinte e oito de dezembro, e este é o Bubuia News. Eu sou a Tainá Oliveira.
 
 **Iraí:** E eu sou o Iraí Santos. Vem com a gente, que hoje tem luz desligando, show milionário no interior, e uma história de livro que vale a pena.
 
-
-*[virgula]*
-
-## B2 · neutro
+### N1 · noticias · neutro
 
 **Iraí:** E já começo com um aviso: se tu mora no Japiim, |lá vem| carrega logo o celular. O bairro tem quatro trechos na lista dos desligamentos de hoje, das oito da manhã às seis da tarde.
 
@@ -32,16 +36,13 @@ Fonte: https://www.history.com/this-day-in-history/December-28/first-commercial-
 
 **Tainá:** E quem tem em casa alguém que depende de aparelho ligado na tomada, |verdade| esse precisa se organizar desde cedo, viu?
 
+### N2 · noticias · neutro
+
 **Iraí:** E olha, na Zona Leste tem gente de olho é na torneira. |a adutora| Isso, a da Cosme Ferreira, que vazou ontem. Segundo o g um, a Águas de Manaus esperava terminar o conserto no domingo mesmo, e a água ia voltar aos poucos.
 
 **Tainá:** Então, por garantia, guarda um baldinho.
 
-Fonte: https://www.portaldoholanda.com.br/amazonas/parada-programada-nesta-segunda-veja-os-bairros-de-manaus-e-as-cidades-do-am-na-lista
-Fonte: https://g1.globo.com/am/amazonas/noticia/2026/12/27/adutora-rompe-na-avenida-cosme-ferreira-e-pode-afetar-abastecimento-de-agua-na-zona-leste-de-manaus.ghtml
-
-*[virgula]*
-
-## B3 · serio
+### N3 · noticias · serio
 
 **Tainá:** Agora, Iraí, uma conta que me deixou pensando. Coari está em emergência por causa da seca, |certo| e a prefeitura fechou dois shows pro Réveillon. Sabe por quanto?
 
@@ -55,11 +56,7 @@ Fonte: https://g1.globo.com/am/amazonas/noticia/2026/12/27/adutora-rompe-na-aven
 
 **Iraí:** O de oitocentos mil. |esse mesmo| E no mesmo dia em que o Ministério Público recomendou suspender o contrato.
 
-Fonte: https://g1.globo.com/am/amazonas/noticia/2026/12/27/em-emergencia-por-estiagem-coari-contrata-calcinha-preta-e-raca-negra-por-r-24-milhoes.ghtml
-
-*[virgula]*
-
-## B4 · leve
+### N4 · noticias · leve
 
 **Iraí:** Deixa eu trazer uma coisa boa, que a gente precisa. <breath> Lá no Alvorada, o centro socioeducativo feminino ganhou uma biblioteca, com mais de quinhentos livros. |que lindo| E tudo doado.
 
@@ -69,13 +66,25 @@ Fonte: https://g1.globo.com/am/amazonas/noticia/2026/12/27/em-emergencia-por-est
 
 **Tainá:** Olha aí. Às vezes, é um livro que alguém ia deixar parado na estante, né?
 
-Fonte: https://www.acritica.com/educacao/sejusc-inaugura-minibiblioteca-com-mais-de-500-livros-em-manaus/
+### D1 · despedida · leve
 
-## B5 · leve
-
-**Tainá:** E é isso por hoje! As fontes de tudo o que a gente contou estão na descrição do episódio.
+**Tainá:** E é isso por hoje! A gente trouxe notícias do g um Amazonas, do Portal do Holanda e do jornal A Crítica. |valeu, gente| Quer saber mais de alguma? Os links estão todos na descrição do episódio, é só tocar.
 
 **Iraí:** Segue o Bubuia News aí no teu aplicativo, |e compartilha| e compartilha com quem é daqui. Até amanhã!
 
+## Montagem
 
-*[encerramento]*
+1. voz: A1
+2. som: vinheta de abertura (a trilha dela segue baixa sob a saudação e some antes da 1ª notícia)
+3. voz: A2
+4. voz: N1
+5. pausa curta: 0,4 s, sem som
+6. voz: N2
+7. vírgula sonora
+8. voz: N3
+9. vírgula sonora, com pausa maior antes
+10. voz: N4
+11. som: trilha de encerramento entra baixa sob a despedida, sobe no fim e some
+12. voz: D1
+
+Cerca de 3.5 min de fala (530 palavras).

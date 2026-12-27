@@ -1,43 +1,57 @@
-# 14 — Roteiro pensado para o áudio (proposta, 2026-12-27)
+# 14 — Roteiro, som, título e descrição (proposta v2, 2026-12-27)
 
-**Ideia central:** o roteiro não é um texto corrido, é uma **lista de partes na ordem em que tocam**. Cada parte é um **bloco de conversa** (vira um arquivo de voz) ou um **som** (vinheta pronta). A montagem só segue a lista.
+Exemplo real: `edicoes/2026-12-28/roteiro.json`; versão de leitura em `roteiro.md`.
 
-Exemplo real: `edicoes/2026-12-28/roteiro.json` e a versão de leitura `roteiro.md`.
+## Três partes (ideia do Tap)
 
-## O arquivo `roteiro.json`
-
-- `titulo`: data + três assuntos, com o lugar (busca da Apple).
-- `vozes`: qual voz é a Tainá e qual é o Iraí.
-- `sequencia`: lista de partes.
-  - **som**: `abertura`, `virgula` ou `encerramento`.
-  - **bloco**: `id`, `humor` (serio, neutro, leve), `fontes` e `falas`.
-  - **fala**: `quem`, `estilo` (como dizer; não é lido em voz alta) e `texto` (exatamente o que é dito).
-
-Dentro do `texto`: `|reação|` é o outro locutor falando por cima; `<breath>`, `<laugh>`, `<chuckle>`, `<sigh>`, `<gasp>` são marcas de expressão.
-
-O formato corresponde ao que a API do Gemini recebe (`speaker`, `style`, texto): [documentação](https://aistudio.google.com/docs/speech-generation).
-
-## Do roteiro ao mp3
-
-| Etapa | O que faz | Quem |
+| Parte | Conteúdo | Blocos de voz |
 |---|---|---|
-| 1. Captura | `fluxo/capturar.py` gera a lista de assuntos | script (feito) |
-| 2. Roteiro | escolhe, confirma na fonte e escreve | Claude |
-| 3. Conferência | `fluxo/conferir.py` acha o que soaria errado; segunda leitura dos fatos | script (feito) + Claude |
-| 4. Voz | um arquivo por bloco, com os dois locutores juntos | script + API (a fazer) |
-| 5. Montagem | junta blocos e sons, iguala volume, grava mp3 | script com ffmpeg (a fazer) |
+| Abertura | efeméride; depois saudação e um gancho de uma frase | 2 |
+| Notícias | cada notícia, ou duas ligadas, é uma conversa | 1 por notícia |
+| Despedida | veículos do dia, aviso dos links na descrição, tchau | 1 |
 
-**Por que um arquivo por bloco:** a conversa fica natural lá dentro, cada bloco tem duração conhecida para encaixar vinheta e trilha, e se um sair com defeito só ele é gerado de novo.
+**Diferença em relação à ideia original:** as notícias são uma parte do programa, mas não um único arquivo de voz. Separadas, dá para pôr som entre elas e refazer só a que sair com defeito. A troca: a conversa recomeça a cada bloco. Por isso a primeira fala de cada notícia puxa o assunto anterior quando há ligação.
 
-## Edição em três degraus
+## Um arquivo, três resultados
 
-1. Voz + abertura, vírgula sonora e encerramento, com volume igualado.
-2. Uma trilha única e baixa sob a abertura e a despedida, que some nas notícias.
-3. Só se fizer falta: trilha também nas notícias. Sem escolha de música por humor (D10).
+O Claude escreve `roteiro.json` uma vez, já com título, chamada e um resumo por notícia. Dele saem a voz, a montagem e a descrição. Tudo fecha junto, antes do áudio (D40).
+
+- **Bloco:** `id`, `parte`, `passagem`, `humor`, `resumo`, `fontes`, `falas`.
+- **Fala:** `quem`, `estilo` (não é lido) e `texto`. `|reação|` é o outro falando por cima; `<breath>`, `<laugh>`, `<chuckle>`, `<sigh>`, `<gasp>` são marcas de expressão. Formato compatível com a [API do Gemini](https://aistudio.google.com/docs/speech-generation).
+
+## Os sons são escolhidos por regra, não pela IA
+
+O Claude só informa a `passagem`; o script decide o som.
+
+| Situação | Som |
+|---|---|
+| Efeméride | voz seca, sem trilha |
+| Depois da efeméride | vinheta de abertura; a trilha segue baixa sob a saudação e some antes da 1ª notícia |
+| Notícias ligadas (`gancho`) | nada: pausa de 0,4 s |
+| Troca de assunto (`corte`) | vírgula sonora |
+| De séria para leve | pausa maior, depois a vírgula |
+| Notícias | sem trilha |
+| Despedida | trilha entra baixa, sobe no fim e some |
+
+Sons necessários: vinheta de abertura com trilha que possa seguir por baixo, vírgula sonora, trilha de encerramento. A trilha baixa sozinha quando alguém fala. As marcas `|...|` são de voz, não de som.
+
+## Título e descrição
+
+- **Título:** data + dois ou três assuntos com o lugar.
+- **Descrição:** chamada, uma linha por notícia com o link da fonte, aviso de uso de IA. Até 4.000 caracteres ([Podnews](https://podnews.net/article/html-episode-notes-in-podcast-rss)). Os links são copiados dos blocos pelo script, nunca digitados pela IA.
+- **`conferir.py` barra:** notícia sem fonte ou sem resumo, veículo usado que a despedida não citou, descrição longa demais, partes fora de ordem, e o que a voz leria errado.
+
+## Do roteiro ao episódio
+
+1. Captura: `fluxo/capturar.py` (feito).
+2. Roteiro: Claude.
+3. Conferência, descrição e lista de montagem: `fluxo/conferir.py` (feito) + segunda leitura dos fatos pelo Claude.
+4. Voz: um arquivo por bloco (a fazer).
+5. Montagem com ffmpeg (a fazer).
 
 ## Limites conhecidos
 
-- A captura às vezes deixa passar crime sem palavra óbvia no título e às vezes corta demais. O descartado fica listado em `captura.json`; a decisão final é do Claude, pelas regras do arquivo 13.
+- A captura às vezes deixa passar crime e às vezes corta demais; o descartado fica listado em `captura.json`.
 - O feed do g1 alcança cerca de 47 h. Na edição de segunda pode faltar um pedaço da madrugada de sábado; o programa avisa.
 - As reações entre barras ainda não foram ouvidas em português.
-- Falta material: vinheta de abertura e encerramento (só existe `virgula_sonora.mp3`).
+- Só existe a vírgula sonora.

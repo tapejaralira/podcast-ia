@@ -1,14 +1,16 @@
 {
  "edicao": "2026-12-28",
- "titulo": "28/12 - Falta de luz em bairros de Manaus, shows em Coari e livros que mudam vidas",
+ "titulo": "28/12 - Falta de luz em Manaus, shows de R$ 2,4 milhões em Coari e livros no Alvorada",
+ "chamada": "Tem desligamento de energia em nove bairros de Manaus, um Réveillon milionário em cidade em emergência e uma biblioteca que nasceu de doação. Aperte o play!",
  "vozes": {
   "Tainá": "a escolher",
   "Iraí": "a escolher"
  },
- "sequencia": [
+ "blocos": [
   {
-   "tipo": "bloco",
-   "id": "B0",
+   "id": "A1",
+   "parte": "abertura",
+   "passagem": "corte",
    "humor": "leve",
    "fontes": [
     "https://www.history.com/this-day-in-history/December-28/first-commercial-movie-screened"
@@ -27,12 +29,9 @@
    ]
   },
   {
-   "tipo": "som",
-   "nome": "abertura"
-  },
-  {
-   "tipo": "bloco",
-   "id": "B1",
+   "id": "A2",
+   "parte": "abertura",
+   "passagem": "vinheta",
    "humor": "neutro",
    "fontes": [],
    "falas": [
@@ -46,20 +45,16 @@
      "estilo": "tranquilo, simpático",
      "texto": "E eu sou o Iraí Santos. Vem com a gente, que hoje tem luz desligando, show milionário no interior, e uma história de livro que vale a pena."
     }
-   ],
-   "noticia": false
+   ]
   },
   {
-   "tipo": "som",
-   "nome": "virgula"
-  },
-  {
-   "tipo": "bloco",
-   "id": "B2",
+   "id": "N1",
+   "parte": "noticias",
+   "passagem": "corte",
    "humor": "neutro",
+   "resumo": "Dezesseis desligamentos de energia programados para esta segunda; o Japiim é o bairro com mais trechos",
    "fontes": [
-    "https://www.portaldoholanda.com.br/amazonas/parada-programada-nesta-segunda-veja-os-bairros-de-manaus-e-as-cidades-do-am-na-lista",
-    "https://g1.globo.com/am/amazonas/noticia/2026/12/27/adutora-rompe-na-avenida-cosme-ferreira-e-pode-afetar-abastecimento-de-agua-na-zona-leste-de-manaus.ghtml"
+    "https://www.portaldoholanda.com.br/amazonas/parada-programada-nesta-segunda-veja-os-bairros-de-manaus-e-as-cidades-do-am-na-lista"
    ],
    "falas": [
     {
@@ -81,7 +76,19 @@
      "quem": "Tainá",
      "estilo": "séria e cuidadosa",
      "texto": "E quem tem em casa alguém que depende de aparelho ligado na tomada, |verdade| esse precisa se organizar desde cedo, viu?"
-    },
+    }
+   ]
+  },
+  {
+   "id": "N2",
+   "parte": "noticias",
+   "passagem": "gancho",
+   "humor": "neutro",
+   "resumo": "Adutora vazou na Avenida Cosme Ferreira e pode afetar a água em bairros próximos, no Coroado",
+   "fontes": [
+    "https://g1.globo.com/am/amazonas/noticia/2026/12/27/adutora-rompe-na-avenida-cosme-ferreira-e-pode-afetar-abastecimento-de-agua-na-zona-leste-de-manaus.ghtml"
+   ],
+   "falas": [
     {
      "quem": "Iraí",
      "estilo": "emendando o assunto",
@@ -95,13 +102,11 @@
    ]
   },
   {
-   "tipo": "som",
-   "nome": "virgula"
-  },
-  {
-   "tipo": "bloco",
-   "id": "B3",
+   "id": "N3",
+   "parte": "noticias",
+   "passagem": "corte",
    "humor": "serio",
+   "resumo": "Em emergência pela seca, Coari contrata shows de Réveillon por R$ 2,4 milhões",
    "fontes": [
     "https://g1.globo.com/am/amazonas/noticia/2026/12/27/em-emergencia-por-estiagem-coari-contrata-calcinha-preta-e-raca-negra-por-r-24-milhoes.ghtml"
    ],
@@ -139,13 +144,11 @@
    ]
   },
   {
-   "tipo": "som",
-   "nome": "virgula"
-  },
-  {
-   "tipo": "bloco",
-   "id": "B4",
+   "id": "N4",
+   "parte": "noticias",
+   "passagem": "corte",
    "humor": "leve",
+   "resumo": "Biblioteca com mais de 500 livros doados chega ao centro socioeducativo feminino, no Alvorada",
    "fontes": [
     "https://www.acritica.com/educacao/sejusc-inaugura-minibiblioteca-com-mais-de-500-livros-em-manaus/"
    ],
@@ -173,27 +176,23 @@
    ]
   },
   {
-   "tipo": "bloco",
-   "id": "B5",
+   "id": "D1",
+   "parte": "despedida",
+   "passagem": "corte",
    "humor": "leve",
    "fontes": [],
    "falas": [
     {
      "quem": "Tainá",
      "estilo": "animada, despedindo",
-     "texto": "E é isso por hoje! As fontes de tudo o que a gente contou estão na descrição do episódio."
+     "texto": "E é isso por hoje! A gente trouxe notícias do g um Amazonas, do Portal do Holanda e do jornal A Crítica. |valeu, gente| Quer saber mais de alguma? Os links estão todos na descrição do episódio, é só tocar."
     },
     {
      "quem": "Iraí",
      "estilo": "simpático",
      "texto": "Segue o Bubuia News aí no teu aplicativo, |e compartilha| e compartilha com quem é daqui. Até amanhã!"
     }
-   ],
-   "noticia": false
-  },
-  {
-   "tipo": "som",
-   "nome": "encerramento"
+   ]
   }
  ]
 }
