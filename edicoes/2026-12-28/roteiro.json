@@ -1,0 +1,199 @@
+{
+ "edicao": "2026-12-28",
+ "titulo": "28/12 - Falta de luz em bairros de Manaus, shows em Coari e livros que mudam vidas",
+ "vozes": {
+  "Tainá": "a escolher",
+  "Iraí": "a escolher"
+ },
+ "sequencia": [
+  {
+   "tipo": "bloco",
+   "id": "B0",
+   "humor": "leve",
+   "fontes": [
+    "https://www.history.com/this-day-in-history/December-28/first-commercial-movie-screened"
+   ],
+   "falas": [
+    {
+     "quem": "Tainá",
+     "estilo": "curiosa e descontraída",
+     "texto": "Iraí, tu sabe o que aconteceu num vinte e oito de dezembro, |hum| lá em mil oitocentos e noventa e cinco? Uns irmãos franceses cobraram ingresso pra mostrar uns filminhos no subsolo de um café."
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "reconhecendo, bem-humorado",
+     "texto": "Ah, os Lumière! |isso| Foi o começo do cinema, né? E a gente segue pagando ingresso até hoje. <chuckle>"
+    }
+   ]
+  },
+  {
+   "tipo": "som",
+   "nome": "abertura"
+  },
+  {
+   "tipo": "bloco",
+   "id": "B1",
+   "humor": "neutro",
+   "fontes": [],
+   "falas": [
+    {
+     "quem": "Tainá",
+     "estilo": "animada, acolhedora",
+     "texto": "Bom dia! Hoje é segunda-feira, vinte e oito de dezembro, e este é o Bubuia News. Eu sou a Tainá Oliveira."
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "tranquilo, simpático",
+     "texto": "E eu sou o Iraí Santos. Vem com a gente, que hoje tem luz desligando, show milionário no interior, e uma história de livro que vale a pena."
+    }
+   ],
+   "noticia": false
+  },
+  {
+   "tipo": "som",
+   "nome": "virgula"
+  },
+  {
+   "tipo": "bloco",
+   "id": "B2",
+   "humor": "neutro",
+   "fontes": [
+    "https://www.portaldoholanda.com.br/amazonas/parada-programada-nesta-segunda-veja-os-bairros-de-manaus-e-as-cidades-do-am-na-lista",
+    "https://g1.globo.com/am/amazonas/noticia/2026/12/27/adutora-rompe-na-avenida-cosme-ferreira-e-pode-afetar-abastecimento-de-agua-na-zona-leste-de-manaus.ghtml"
+   ],
+   "falas": [
+    {
+     "quem": "Iraí",
+     "estilo": "direto, prestativo",
+     "texto": "E já começo com um aviso: se tu mora no Japiim, |lá vem| carrega logo o celular. O bairro tem quatro trechos na lista dos desligamentos de hoje, das oito da manhã às seis da tarde."
+    },
+    {
+     "quem": "Tainá",
+     "estilo": "preocupada, prática",
+     "texto": "O dia todo? |o dia todo| Eita. E é só lá?"
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "explicando com calma",
+     "texto": "Não, são dezesseis no total, quase tudo em Manaus. |nossa| Tem Adrianópolis, Alvorada, Jorge Teixeira, Chapada, e também um ponto em Itacoatiara e outro em Iranduba. A lista, rua por rua, está no Portal do Holanda."
+    },
+    {
+     "quem": "Tainá",
+     "estilo": "séria e cuidadosa",
+     "texto": "E quem tem em casa alguém que depende de aparelho ligado na tomada, |verdade| esse precisa se organizar desde cedo, viu?"
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "emendando o assunto",
+     "texto": "E olha, na Zona Leste tem gente de olho é na torneira. |a adutora| Isso, a da Cosme Ferreira, que vazou ontem. Segundo o g um, a Águas de Manaus esperava terminar o conserto no domingo mesmo, e a água ia voltar aos poucos."
+    },
+    {
+     "quem": "Tainá",
+     "estilo": "prática",
+     "texto": "Então, por garantia, guarda um baldinho."
+    }
+   ]
+  },
+  {
+   "tipo": "som",
+   "nome": "virgula"
+  },
+  {
+   "tipo": "bloco",
+   "id": "B3",
+   "humor": "serio",
+   "fontes": [
+    "https://g1.globo.com/am/amazonas/noticia/2026/12/27/em-emergencia-por-estiagem-coari-contrata-calcinha-preta-e-raca-negra-por-r-24-milhoes.ghtml"
+   ],
+   "falas": [
+    {
+     "quem": "Tainá",
+     "estilo": "séria, intrigada",
+     "texto": "Agora, Iraí, uma conta que me deixou pensando. Coari está em emergência por causa da seca, |certo| e a prefeitura fechou dois shows pro Réveillon. Sabe por quanto?"
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "curioso, contido",
+     "texto": "Lá vem. Quanto?"
+    },
+    {
+     "quem": "Tainá",
+     "estilo": "séria, clara",
+     "texto": "Dois milhões e quatrocentos mil reais. |nossa| Um milhão e oitocentos pro Calcinha Preta, e seiscentos mil pro Raça Negra."
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "ponderado",
+     "texto": "E sem licitação? |sem| Bom, a lei permite isso quando não tem como ter concorrência. Mas o que a prefeitura disse?"
+    },
+    {
+     "quem": "Tainá",
+     "estilo": "factual",
+     "texto": "O g um perguntou, e até a publicação da reportagem, nada de resposta. |hum| E tem um detalhe: Borba, que também está em emergência, cancelou o show dela na semana passada."
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "sério, conclusivo",
+     "texto": "O de oitocentos mil. |esse mesmo| E no mesmo dia em que o Ministério Público recomendou suspender o contrato."
+    }
+   ]
+  },
+  {
+   "tipo": "som",
+   "nome": "virgula"
+  },
+  {
+   "tipo": "bloco",
+   "id": "B4",
+   "humor": "leve",
+   "fontes": [
+    "https://www.acritica.com/educacao/sejusc-inaugura-minibiblioteca-com-mais-de-500-livros-em-manaus/"
+   ],
+   "falas": [
+    {
+     "quem": "Iraí",
+     "estilo": "respirando, mudando o clima com calma",
+     "texto": "Deixa eu trazer uma coisa boa, que a gente precisa. <breath> Lá no Alvorada, o centro socioeducativo feminino ganhou uma biblioteca, com mais de quinhentos livros. |que lindo| E tudo doado."
+    },
+    {
+     "quem": "Tainá",
+     "estilo": "interessada, afetuosa",
+     "texto": "Isso veio de onde, de algum projeto?"
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "caloroso",
+     "texto": "De um clube de leitura que começou em outubro, com a UEA. E tem uma menina de quinze anos que contou pro jornal A Crítica que, antes, gaguejava pra ler. |poxa| Hoje, ela gosta é de romance e de mistério."
+    },
+    {
+     "quem": "Tainá",
+     "estilo": "emocionada, sorrindo",
+     "texto": "Olha aí. Às vezes, é um livro que alguém ia deixar parado na estante, né?"
+    }
+   ]
+  },
+  {
+   "tipo": "bloco",
+   "id": "B5",
+   "humor": "leve",
+   "fontes": [],
+   "falas": [
+    {
+     "quem": "Tainá",
+     "estilo": "animada, despedindo",
+     "texto": "E é isso por hoje! As fontes de tudo o que a gente contou estão na descrição do episódio."
+    },
+    {
+     "quem": "Iraí",
+     "estilo": "simpático",
+     "texto": "Segue o Bubuia News aí no teu aplicativo, |e compartilha| e compartilha com quem é daqui. Até amanhã!"
+    }
+   ],
+   "noticia": false
+  },
+  {
+   "tipo": "som",
+   "nome": "encerramento"
+  }
+ ]
+}

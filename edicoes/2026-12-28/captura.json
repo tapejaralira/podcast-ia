@@ -1,0 +1,2105 @@
+{
+ "edicao": "2026-12-28",
+ "capturado_em": "2026-12-27T18:53:53-04:00",
+ "fontes": {
+  "acritica": {
+   "ok": true,
+   "novos": 38,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  },
+  "g1": {
+   "ok": true,
+   "novos": 100,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": [
+    "possível lacuna: o feed só alcança 26/12 00:03"
+   ]
+  },
+  "fvs": {
+   "ok": true,
+   "novos": 0,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  },
+  "aguas": {
+   "ok": true,
+   "novos": 0,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  },
+  "marcos": {
+   "ok": true,
+   "novos": 39,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  },
+  "prefeitura": {
+   "ok": true,
+   "novos": 2,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  },
+  "atual": {
+   "ok": true,
+   "novos": 23,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  },
+  "agencia": {
+   "ok": true,
+   "novos": 0,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  },
+  "capital": {
+   "ok": true,
+   "novos": 7,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  },
+  "holanda": {
+   "ok": true,
+   "novos": 16,
+   "desde": "2026-12-25T18:53-04:00",
+   "falhas": []
+  }
+ },
+ "assuntos": [
+  {
+   "id": "N001",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Em emergência por estiagem, Coari contrata Calcinha Preta e Raça Negra por R$ 2,4 milhões",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/em-emergencia-por-estiagem-coari-contrata-calcinha-preta-e-raca-negra-por-r-24-milhoes.ghtml",
+     "data": "2026-12-27T17:19-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N002",
+   "materias": [
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Em Carauari, MP aciona Justiça para restabelecer energia elétrica",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/27/carauari-mpam-aciona-justica-restabelecer-energia-eletrica",
+     "data": "2026-12-27T17:06-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N003",
+   "materias": [
+    {
+     "fonte": "Diário da Capital",
+     "titulo": "Vazamento em adutora alaga a Cosme Ferreira, no Coroado, zona Leste de Manaus",
+     "url": "https://diariodacapital.com/materias/vazamento-em-adutora-alaga-a-cosme-ferreira-no-coroado-zona-leste-de-manaus",
+     "data": "2026-12-27T16:13-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Adutora rompe na Avenida Cosme Ferreira e pode afetar abastecimento de água na Zona Leste de Manaus",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/adutora-rompe-na-avenida-cosme-ferreira-e-pode-afetar-abastecimento-de-agua-na-zona-leste-de-manaus.ghtml",
+     "data": "2026-12-27T14:35-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N004",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Mestres Nacionais de Xadrez vão disputar torneio em Manaus",
+     "url": "https://www.portaldoholanda.com.br/amazonas/mestres-nacionais-de-xadrez-vao-disputar-torneio-em-manaus",
+     "data": "2026-12-27T16:00-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N005",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Artistas do Amazonas destacam conquistas que marcaram a cultura em 2026",
+     "url": "https://www.acritica.com/entretenimento/artistas-do-amazonas-destacam-conquistas-que-marcaram-a-cultura-em-2026",
+     "data": "2026-12-27T14:53-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N006",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Sejusc inaugura minibiblioteca com mais de 500 livros em Manaus",
+     "url": "https://www.acritica.com/educacao/sejusc-inaugura-minibiblioteca-com-mais-de-500-livros-em-manaus",
+     "data": "2026-12-27T14:31-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N007",
+   "materias": [
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Estoquista entre as 180 vagas de emprego do Sine Manaus",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/27/estoquista-180-vagas-emprego-sine-manaus",
+     "data": "2026-12-27T13:59-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Sine Manaus divulga 180 vagas para áreas diversas; veja onde se candidatar",
+     "url": "https://www.portaldoholanda.com.br/amazonas/sine-manaus-divulga-180-vagas-para-areas-diversas-veja-onde-se-candidatar",
+     "data": "2026-12-27T13:30-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "Prefeitura de Manaus",
+     "titulo": "Sine Manaus oferta 180 vagas de emprego nesta segunda-feira, 28/12",
+     "url": "https://www.manaus.am.gov.br/noticia/oportunidade/180-vagas-de-emprego-nesta-segunda",
+     "data": "2026-12-27T11:56-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Sine Amazonas anuncia 75 vagas de emprego para segunda-feira",
+     "url": "https://www.portaldoholanda.com.br/amazonas/sine-amazonas-anuncia-75-vagas-de-emprego-para-segunda-feira",
+     "data": "2026-12-27T10:49-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "A Crítica",
+     "titulo": "Sine Amazonas divulga 75 vagas de emprego para segunda-feira (28)",
+     "url": "https://www.acritica.com/economia/sine-amazonas-divulga-75-vagas-de-emprego-para-segunda-feira-28",
+     "data": "2026-12-27T10:36-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Sine AM divulga 75 vagas de emprego para segunda-feira (28)",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/27/sine-amazonas-divulga-75-vagas-emprego",
+     "data": "2026-12-27T10:21-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N008",
+   "materias": [
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "Simaria e Raça Negra são atrações do Réveillon em dois pontos de Manaus",
+     "url": "https://amazonasatual.com.br/simaria-e-raca-negra-sao-atracoes-do-reveillon-em-dois-pontos-de-manaus",
+     "data": "2026-12-27T12:50-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N009",
+   "materias": [
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Grupo Jurubebas celebra 10 anos de teatro e anuncia estreia de 'Búfalo'",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/27/grupo-jurubebas-teatro-estreia-bufalo",
+     "data": "2026-12-27T11:53-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N010",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Copa do Mundo, eleição e incêndios lideram buscas no Google no Amazonas em 2026; veja o top 10",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/copa-do-mundo-eleicao-e-incendios-lideram-buscas-no-google-no-amazonas-em-2026-veja-o-top-10.ghtml",
+     "data": "2026-12-27T11:35-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N011",
+   "materias": [
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Amazonas escolheu dois governadores em 2026",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/27/retrospectiva-2026-amazonas",
+     "data": "2026-12-27T11:25-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N012",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Com filho de 2 anos no colo e ex-esposa ferida no porta-malas, suspeito capota carro durante fuga em Manaus",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/com-filho-de-2-anos-no-colo-e-ex-esposa-ferida-no-porta-malas-suspeito-capota-carro-durante-fuga-em-manaus.ghtml",
+     "data": "2026-12-27T10:52-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N013",
+   "materias": [
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "Escolas de samba de Manaus definem ordem de apresentação de desfile",
+     "url": "https://amazonasatual.com.br/escolas-de-samba-de-manaus-definem-ordem-de-apresentacao-de-desfile",
+     "data": "2026-12-27T10:48-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N014",
+   "materias": [
+    {
+     "fonte": "Prefeitura de Manaus",
+     "titulo": "NOTA DE PESAR",
+     "url": "https://www.manaus.am.gov.br/noticia/nota-de-pesar/nota-de-pesar-semulsp",
+     "data": "2026-12-27T10:29-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N015",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Lutadoras do AM buscam apoio para o Mundial de Muay Thai em 2027",
+     "url": "https://www.acritica.com/esportes/lutadoras-do-am-buscam-apoio-para-o-mundial-de-muay-thai-em-2027",
+     "data": "2026-12-27T10:27-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N016",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Amazonas lidera proporção de moradores em favelas no país e também enfrenta extremos climáticos, aponta estudo",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/amazonas-lidera-proporcao-de-moradores-em-favelas-no-pais-e-tambem-enfrenta-extremos-climaticos-aponta-estudo.ghtml",
+     "data": "2026-12-27T09:34-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N017",
+   "materias": [
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "Estudantes de Manaus vão disputar competição de matemática na Tailândia",
+     "url": "https://amazonasatual.com.br/estudantes-de-manaus-vao-disputar-competicao-de-matematica-na-tailandia",
+     "data": "2026-12-27T08:50-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N018",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Crimes contra menores avançam 19% no Amazonas",
+     "url": "https://www.acritica.com/policia/crimes-contra-menores-avancam-19-no-amazonas",
+     "data": "2026-12-27T08:38-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N019",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Produção do guaraná movimenta a economia em Maués",
+     "url": "https://www.acritica.com/economia/producao-do-guarana-movimenta-a-economia-em-maues",
+     "data": "2026-12-27T08:10-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N020",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Guarda-chuva na bolsa: domingo mistura sol forte e risco de trovoada em Manaus",
+     "url": "https://www.portaldoholanda.com.br/amazonas/guarda-chuva-na-bolsa-domingo-mistura-sol-forte-e-risco-de-trovoada-em-manaus",
+     "data": "2026-12-27T06:10-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N021",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Parada programada nesta segunda: veja os bairros de Manaus e as cidades do AM na lista",
+     "url": "https://www.portaldoholanda.com.br/amazonas/parada-programada-nesta-segunda-veja-os-bairros-de-manaus-e-as-cidades-do-am-na-lista",
+     "data": "2026-12-27T06:04-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N022",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Seca exige cuidados extras com alimentação e água para gado, alerta veterinário em RR",
+     "url": "https://g1.globo.com/rr/roraima/noticia/2026/12/27/seca-exige-cuidados-extras-com-alimentacao-e-agua-para-gado-alerta-veterinario-em-rr.ghtml",
+     "data": "2026-12-27T05:00-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N023",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Após desaparecimento de menino no Natal, bombeiros explicam estratégias de busca na mata",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/apos-desaparecimento-de-menino-no-natal-bombeiros-explicam-estrategias-de-busca-na-mata.ghtml",
+     "data": "2026-12-27T05:00-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N024",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Previsão do tempo hoje para Manaus (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+     "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-manaus-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+     "data": "2026-12-27T00:03-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N025",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Chuva alaga rua, invade casas e expõe problemas enfrentados há 30 anos no Jorge Teixeira, em Manaus",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/chuva-alaga-rua-invade-casas-e-expoe-problemas-enfrentados-ha-30-anos-no-jorge-teixeira-em-manaus.ghtml",
+     "data": "2026-12-26T18:39-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N026",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Ateliê 23 encerra o ano com quatro sessões do premiado espetáculo ‘Sebastião’ em Manaus",
+     "url": "https://www.acritica.com/entretenimento/atelie-23-encerra-o-ano-com-quatro-sessoes-do-premiado-espetaculo-sebastiao-em-manaus",
+     "data": "2026-12-26T18:35-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Ateliê 23 apresenta quatro sessões do espetáculo 'Sebastião'",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/26/atelie-23-apresenta-quatro-sessoes-do-espetaculo-sebastiao",
+     "data": "2026-12-26T11:38-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N027",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Saídas de Manaus têm fluxo intenso no retorno do feriadão de Natal",
+     "url": "https://www.portaldoholanda.com.br/amazonas/saidas-de-manaus-tem-fluxo-intenso-no-retorno-do-feriadao-de-natal",
+     "data": "2026-12-26T18:24-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N028",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "MP apura possível suspensão de serviços de saúde no fim de ano em Anori, no AM",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/mp-apura-possivel-suspensao-de-servicos-de-saude-no-fim-de-ano-em-anori-no-am.ghtml",
+     "data": "2026-12-26T17:24-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N029",
+   "materias": [
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Homem é preso com drogas em rip-rap na zona Oeste de Manaus",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/26/apreensao-drogas-rip-rap-lirio-do-vale-manaus",
+     "data": "2026-12-26T17:07-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N030",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Viatura da PM bate em veículos estacionados e fere homem na perna no interior do Amazonas",
+     "url": "https://www.portaldoholanda.com.br/amazonas/viatura-da-pm-bate-em-veiculos-estacionados-e-fere-homem-na-perna-no-interior-do-amazonas",
+     "data": "2026-12-26T17:05-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Viatura da PM atinge três veículos estacionados em rua no interior do Amazonas; VÍDEO",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/viatura-da-pm-atinge-tres-veiculos-estacionados-em-rua-no-interior-do-amazonas-video.ghtml",
+     "data": "2026-12-26T10:25-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N031",
+   "materias": [
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Carro colide contra ônibus em Manaus e fica com a frente destruída",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/26/carro-colide-onibus-lider-torquato-tapajos-manaus",
+     "data": "2026-12-26T16:35-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N032",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Amazonas fecha 2026 com mais de 62 toneladas de drogas fora de circulação",
+     "url": "https://www.portaldoholanda.com.br/amazonas/amazonas-fecha-2026-com-mais-de-62-toneladas-de-drogas-fora-de-circulacao",
+     "data": "2026-12-26T15:15-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N033",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Retrospectiva Amazonas 2026: Rede Amazônica relembra fatos que marcaram o estado em programa",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/retrospectiva-amazonas-2026-rede-amazonica-relembra-fatos-que-marcaram-o-estado-em-programa.ghtml",
+     "data": "2026-12-26T15:02-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N034",
+   "materias": [
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Parintins celebra casamento coletivo de 40 casais domingo",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/26/casamento-coletivo-parintins-2026",
+     "data": "2026-12-26T14:22-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N035",
+   "materias": [
+    {
+     "fonte": "Diário da Capital",
+     "titulo": "Lula deve iniciar 4º mandato com 41 ministérios, maior número desde 1985",
+     "url": "https://diariodacapital.com/materias/lula-deve-iniciar-4-mandato-com-41-ministerios-maior-numero-desde-1985",
+     "data": "2026-12-26T14:16-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N036",
+   "materias": [
+    {
+     "fonte": "Diário da Capital",
+     "titulo": "Banda da Bica lança marchinha para festejar 40 anos no Carnaval de 2027",
+     "url": "https://diariodacapital.com/materias/banda-da-bica-lanca-marchinha-para-festejar-40-anos-no-carnaval-de-2027",
+     "data": "2026-12-26T14:12-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "A Crítica",
+     "titulo": "Banda da Bica divulga marchinha-tema para celebrar 40 anos em 2027",
+     "url": "https://www.acritica.com/entretenimento/banda-da-bica-divulga-marchinha-tema-para-celebrar-40-anos-em-2027",
+     "data": "2026-12-26T13:54-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N037",
+   "materias": [
+    {
+     "fonte": "Portal do Marcos Santos",
+     "titulo": "Parintinense pesca tucunaré de 79 cm e pode igualar recorde",
+     "url": "https://www.portalmarcossantos.com.br/2026/12/26/tucunare-pinima-recorde-alexandre-leal",
+     "data": "2026-12-26T14:08-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N038",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Menino com autismo aprendeu a descer escada de casa no dia em que desapareceu em Manacapuru, diz avó",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/menino-com-autismo-aprendeu-a-descer-escada-de-casa-no-dia-em-que-desapareceu-em-manacapuru-diz-avo.ghtml",
+     "data": "2026-12-26T13:34-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N039",
+   "materias": [
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "Hospitais de Manaus registram 197 atendimentos por acidentes de trânsito no Natal",
+     "url": "https://amazonasatual.com.br/hospitais-de-manaus-registram-197-atendimentos-por-acidentes-de-transito-no-natal",
+     "data": "2026-12-26T13:05-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    },
+    {
+     "fonte": "A Crítica",
+     "titulo": "Acidentes de trânsito no Natal crescem 34% em Manaus, diz SES-AM",
+     "url": "https://www.acritica.com/manaus/acidentes-de-transito-no-natal-crescem-34-em-manaus-diz-ses-am",
+     "data": "2026-12-26T12:17-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Motos respondem por 148 das 197 entradas hospitalares por acidentes de trânsito no Natal em Manaus em 2026",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/motos-respondem-por-148-das-197-entradas-hospitalares-por-acidentes-de-transito-no-natal-em-manaus-em-2026.ghtml",
+     "data": "2026-12-26T09:15-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N040",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Samba, convidados e DJ: Timboca encerra programação de 2026 neste domingo (27)",
+     "url": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/12/26/samba-convidados-e-dj-timboca-encerra-programacao-de-2026-neste-domingo-27.ghtml",
+     "data": "2026-12-26T11:33-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N041",
+   "materias": [
+    {
+     "fonte": "Diário da Capital",
+     "titulo": "Chegada da Kamélia acontece em 9 de janeiro e dará início ao Carnaval de Manaus 2027",
+     "url": "https://diariodacapital.com/materias/chegada-da-kamelia-acontece-em-9-de-janeiro-e-dara-inicio-ao-carnaval-de-manaus-2027",
+     "data": "2026-12-26T11:23-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N042",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Jornalista, escritor e ex-vereador de Manaus Gabriel Andrade morre aos 76 anos",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/jornalista-escritor-e-ex-vereador-de-manaus-gabriel-andrade-morre-aos-76-anos.ghtml",
+     "data": "2026-12-26T11:06-04:00",
+     "marcas": []
+    },
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "Morre Gabriel Andrade, uma das referências do jornalismo amazonense",
+     "url": "https://amazonasatual.com.br/morre-gabriel-andrade-uma-das-referencias-do-jornalismo-amazonense",
+     "data": "2026-12-25T19:58-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    },
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Morre o jornalista e ex-vereador Gabriel Andrade",
+     "url": "https://www.portaldoholanda.com.br/amazonas/morre-o-jornalista-e-ex-vereador-gabriel-andrade",
+     "data": "2026-12-25T19:57-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N043",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Chuva forte atinge Manaus neste sábado; Inmet prevê pancadas até a noite",
+     "url": "https://www.portaldoholanda.com.br/amazonas/chuva-forte-atinge-manaus-neste-sabado-inmet-preve-pancadas-ate-a-noite",
+     "data": "2026-12-26T10:50-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N044",
+   "materias": [
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "TRE-AM cancela inserções de TV do Cidadania a pedido do MDB",
+     "url": "https://amazonasatual.com.br/tre-am-cancela-insercoes-de-tv-do-cidadania-a-pedido-do-mdb",
+     "data": "2026-12-26T10:12-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N045",
+   "materias": [
+    {
+     "fonte": "Diário da Capital",
+     "titulo": "Parintins 2027: pacotes de barco variam de R$ 450 a R$ 21,5 mil",
+     "url": "https://diariodacapital.com/materias/parintins-2027-pacotes-de-barco-variam-de-r-450-a-r-215-mil",
+     "data": "2026-12-26T09:47-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N046",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Codam e CAS aprovam R$ 15,5 bilhões para a indústria no Amazonas",
+     "url": "https://www.acritica.com/economia/codam-e-cas-aprovam-r-155-bilhoes-para-a-industria-no-amazonas",
+     "data": "2026-12-26T09:42-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N047",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Jaqueline Amorim volta ao UFC em março e projeta três lutas em 2027",
+     "url": "https://www.acritica.com/esportes/jaqueline-amorim-volta-ao-ufc-em-marco-e-projeta-tres-lutas-em-2027",
+     "data": "2026-12-26T09:30-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N048",
+   "materias": [
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "TRE-AM mantém multa de R$ 10 mil à deputada Brena Dianná",
+     "url": "https://amazonasatual.com.br/tre-am-mantem-multa-de-r-10-mil-a-deputada-brena-dianna",
+     "data": "2026-12-26T09:22-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N049",
+   "materias": [
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "Caso Benício: Justiça marca audiência para janeiro de 2027",
+     "url": "https://amazonasatual.com.br/caso-benicio-justica-marca-audiencia-para-janeiro-de-2027",
+     "data": "2026-12-26T09:00-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N050",
+   "materias": [
+    {
+     "fonte": "Amazonas Atual",
+     "titulo": "Massacre no Rio Abacaxis, no Amazonas: seis anos de impunidade",
+     "url": "https://amazonasatual.com.br/massacre-no-rio-abacaxis-no-amazonas-seis-anos-de-impunidade",
+     "data": "2026-12-26T08:56-04:00",
+     "marcas": [
+      "só pauta: confirmar em outra fonte"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "N051",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Homem invade casa para roubar, foge pelo muro e suspeito acaba preso no Amazonas",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/homem-invade-casa-para-roubar-foge-pelo-muro-e-suspeito-acaba-preso-no-amazonas.ghtml",
+     "data": "2026-12-26T08:54-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N052",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Professor amazonense contribui com glossário de direitos humanos",
+     "url": "https://www.acritica.com/colunas/luciano-falbo/opiniao/professor-amazonense-contribui-com-glossario-de-direitos-humanos",
+     "data": "2026-12-26T08:34-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N053",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "PPB põe a ZFM na rota dos chips",
+     "url": "https://www.acritica.com/colunas/luciano-falbo/opiniao/ppb-poe-a-zfm-na-rota-dos-chips",
+     "data": "2026-12-26T08:26-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N054",
+   "materias": [
+    {
+     "fonte": "A Crítica",
+     "titulo": "Manaus e o preço cobrado pelo processo de desarborização",
+     "url": "https://www.acritica.com/colunas/editorial-do-jornal-a-critica/opiniao/manaus-e-o-preco-cobrado-pelo-processo-de-desarborizacao",
+     "data": "2026-12-26T08:00-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N055",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Céu amazônico alterna sol e trovoada neste sábado, com Manaus perto dos 30°C",
+     "url": "https://www.portaldoholanda.com.br/amazonas/ceu-amazonico-alterna-sol-e-trovoada-neste-sabado-com-manaus-perto-dos-30c",
+     "data": "2026-12-26T06:10-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N056",
+   "materias": [
+    {
+     "fonte": "Portal do Holanda",
+     "titulo": "Domingo sem luz em Manaus: Japiim concentra 6 dos 11 desligamentos de amanhã (27), com cortes de até 10 horas",
+     "url": "https://www.portaldoholanda.com.br/amazonas/domingo-sem-luz-em-manaus-japiim-concentra-6-dos-11-desligamentos-de-amanha-27-com-cortes-de-ate-10-horas",
+     "data": "2026-12-26T06:03-04:00",
+     "marcas": []
+    }
+   ]
+  },
+  {
+   "id": "N057",
+   "materias": [
+    {
+     "fonte": "g1 Amazonas",
+     "titulo": "Sul do AM entra no radar de avanço do garimpo; relatório cita vulnerabilidade em municípios com Terras indígenas",
+     "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/sul-do-am-entra-no-radar-de-avanco-do-garimpo-relatorio-cita-vulnerabilidade-em-municipios-com-terras-indigenas.ghtml",
+     "data": "2026-12-26T05:00-04:00",
+     "marcas": []
+    }
+   ]
+  }
+ ],
+ "descartadas": [
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Projeto busca arte que use IA para reverter imaginário racista",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/projeto-arte-inteligencia-artificial-reverter-imaginario-racista",
+   "data": "2026-12-27T18:00-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Lula confirma presença no Fórum Econômico de Davos; saiba mais sobre o evento",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/lula-confirma-presenca-forum-economico-davos",
+   "data": "2026-12-27T17:47-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Pesquisadores defendem reconhecimento da ciência indígena",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/pesquisadores-defendem-reconhecimento-ciencia-indigena",
+   "data": "2026-12-27T17:38-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Ação integrada causa prejuízo de R$ 7,93 bi ao crime organizado no país",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/acao-integrada-prejuizo-crime-organizado-brasil",
+   "data": "2026-12-27T17:21-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Holanda",
+   "titulo": "Morador de rua morre atropelado por motociclista em rua do Terra Nova",
+   "url": "https://www.portaldoholanda.com.br/amazonas/morador-de-rua-morre-atropelado-por-motociclista-em-rua-do-terra-nova",
+   "data": "2026-12-27T17:00-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Homem é morto pelo próprio irmão com arma branca em Parintins",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/homem-morto-golpe-arma-branca-irmao-parintins-amazonas",
+   "data": "2026-12-27T16:40-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Incêndio atinge casa de repouso em SP; idosa morre e outras quatro ficam feridas",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/incendio-casa-repouso-sao-paulo-idosa-morre-feridas",
+   "data": "2026-12-27T16:14-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Após mais de um ano presa na Rússia, atleta brasileira retorna ao país",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/apos-mais-de-um-ano-presa-na-russia-atleta-brasileira-retorna-ao-pais",
+   "data": "2026-12-27T15:57-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Atleta brasileira retorna ao país após mais de um ano presa na Rússia",
+   "url": "https://amazonasatual.com.br/atleta-brasileira-retorna-ao-pais-apos-mais-de-um-ano-presa-na-russia",
+   "data": "2026-12-27T15:55-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Economia Circular integrará base curricular da Educação Profissional",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/economia-circular-base-curricular-educacao-profissional",
+   "data": "2026-12-27T15:36-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Autônomos de alta renda deverão emitir CNPJ técnico até março",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/autonomos-de-alta-renda-deverao-emitir-cnpj-tecnico-ate-marco",
+   "data": "2026-12-27T15:14-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "g1 Amazonas",
+   "titulo": "Homem é morto a golpes de facão após possível cobrança de dívida no interior do Amazonas",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/homem-e-morto-a-golpes-de-facao-apos-possivel-cobranca-de-divida-no-interior-do-amazonas.ghtml",
+   "data": "2026-12-27T15:09-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Seguro viagem cresce 12,2% no Norte e Nordeste, aponta levantamento",
+   "url": "https://www.acritica.com/geral/seguro-viagem-cresce-122-no-norte-e-nordeste-aponta-levantamento",
+   "data": "2026-12-27T14:56-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Brasil consolida maior ciclo de concessões rodoviárias da história",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/brasil-consolida-maior-ciclo-concessoes-rodoviarias",
+   "data": "2026-12-27T14:50-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "K-beauty cresce 73,3% e encontra 2,6 milhões de consumidores no Brasil",
+   "url": "https://www.acritica.com/entretenimento/k-beauty-cresce-733-e-encontra-26-milhoes-de-consumidores-no-brasil",
+   "data": "2026-12-27T14:46-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Sauna faz bem à saúde? Veja os efeitos do calor no organismo",
+   "url": "https://www.acritica.com/saude/sauna-faz-bem-a-saude-veja-os-efeitos-do-calor-no-organismo",
+   "data": "2026-12-27T14:39-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Dois bombeiros morrem durante incêndio em loja no Rio de Janeiro",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/bombeiros-morrem-incendio-loja-rio-de-janeiro",
+   "data": "2026-12-27T14:37-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Robério Braga propõe reflexão sobre o sentido do Natal e a chegada do Ano-Novo",
+   "url": "https://www.acritica.com/colunas/roberio-braga/opiniao/roberio-braga-propoe-reflexao-sobre-o-sentido-do-natal-e-a-chegada-do-ano-novo",
+   "data": "2026-12-27T14:36-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Projeto conecta áreas de conservação na Amazônia e em outros biomas",
+   "url": "https://www.acritica.com/amazonia/projeto-conecta-areas-de-conservacao-na-amazonia-e-em-outros-biomas",
+   "data": "2026-12-27T14:25-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Pedestre morre após ser atropelado por moto na zona Norte de Manaus",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/pedestre-morre-atropelado-moto-zona-norte-manaus",
+   "data": "2026-12-27T14:17-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "De uvas a tangerinas: o significado das frutas na ceia da virada",
+   "url": "https://www.acritica.com/geral/de-uvas-a-tangerinas-o-significado-das-frutas-na-ceia-da-virada",
+   "data": "2026-12-27T14:04-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "g1 Amazonas",
+   "titulo": "Amazonas tem 864 mortes violentas de mulheres em quase 10 anos e registra um feminicídio a cada quatro dias",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/amazonas-tem-864-mortes-violentas-de-mulheres-em-quase-10-anos-e-registra-um-feminicidio-a-cada-quatro-dias.ghtml",
+   "data": "2026-12-27T13:50-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Inmet emite alerta de onda de calor para 10 estados e o DF",
+   "url": "https://www.acritica.com/geral/inmet-emite-alerta-de-onda-de-calor-para-10-estados-e-o-df",
+   "data": "2026-12-27T13:31-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Entrega de 641 veículos amplia atendimento do SUS em 25 estados",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/entrega-de-641-veiculos-amplia-atendimento-do-sus-em-25-estados",
+   "data": "2026-12-27T13:30-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Antas serão reintroduzidas em área de Mata Atlântica no Rio",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/antas-reintroduzidas-mata-atlantica-rio",
+   "data": "2026-12-27T13:00-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Sudam viabiliza R$ 101,8 bi em empreendimentos na Amazônia Legal",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/sudam-viabiliza-recursos-empreendimentos-amazonia-legal",
+   "data": "2026-12-27T12:30-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Inmet faz novos alertas de calor intenso, tempestade e baixa umidade",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/inmet-faz-novos-alertas-de-calor-intenso-tempestade-e-baixa-umidade",
+   "data": "2026-12-27T12:00-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Cobrança de dívida de R$ 20 termina em homicídio com golpes de terçado",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/homem-morto-golpes-tercado-divida-20-itapiranga-amazonas",
+   "data": "2026-12-27T11:39-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Banco do Brasil anuncia medidas de apoio a vítimas das chuvas em MS",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/banco-do-brasil-anuncia-medidas-de-apoio-a-vitimas-das-chuvas-em-ms",
+   "data": "2026-12-27T11:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Acesso à internet em escolas públicas da região Norte cresce 220,1%",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/acesso-internet-escolas-publicas-regiao-norte-cresce",
+   "data": "2026-12-27T10:56-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Caso Master: Fachin diz não defender ‘indefensável’ e admite ferimentos pessoais",
+   "url": "https://amazonasatual.com.br/caso-master-fachin-diz-nao-defender-indefensavel-e-admite-ferimentos-pessoais",
+   "data": "2026-12-27T10:41-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Vereadora diz que demitiu chefe de gabinete preso por tentativa de feminicídio",
+   "url": "https://amazonasatual.com.br/vereadora-diz-que-demitiu-chefe-de-gabinete-preso-por-tentativa-de-feminicidio",
+   "data": "2026-12-27T10:25-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Amazonas Atual",
+   "titulo": "Homem é morto a golpes de terçado em Itapiranga",
+   "url": "https://amazonasatual.com.br/homem-e-morto-a-golpes-de-tercado-em-itapiranga",
+   "data": "2026-12-27T09:48-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "PF prende advogado investigado por incitar atentado contra Lula",
+   "url": "https://www.acritica.com/geral/pf-prende-advogado-investigado-por-incitar-atentado-contra-lula",
+   "data": "2026-12-27T09:46-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "PF prende advogado investigado por incitar ataques contra Lula na posse",
+   "url": "https://amazonasatual.com.br/pf-prende-advogado-investigado-por-incitar-ataques-contra-lula-na-posse",
+   "data": "2026-12-27T09:46-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Sindicato dos Rodoviários é presidido pelo irmão do presidente afastado",
+   "url": "https://amazonasatual.com.br/sindicato-dos-rodoviarios-e-presidido-pelo-irmao-do-presidente-afastado",
+   "data": "2026-12-27T09:18-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "A Crítica",
+   "titulo": "Motociclista atropela e mata homem na zona Norte de Manaus",
+   "url": "https://www.acritica.com/policia/motociclista-atropela-e-mata-homem-na-zona-norte-de-manaus",
+   "data": "2026-12-27T09:10-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Amazônia pode sofrer savanização até 2050, alerta climatologista",
+   "url": "https://amazonasatual.com.br/amazonia-pode-sofrer-savanizacao-ate-2050-alerta-climatologista",
+   "data": "2026-12-27T08:58-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Especialistas apontam hábitos para viver bem e com saúde em 2027",
+   "url": "https://www.acritica.com/saude/especialistas-apontam-habitos-para-viver-bem-e-com-saude-em-2027",
+   "data": "2026-12-27T08:56-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Crânio humano é encontrado em igarapé do Jorge Teixeira após temporal",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/cranio-humano-encontrado-igarape-jorge-teixeira-manaus",
+   "data": "2026-12-27T08:53-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Holanda",
+   "titulo": "PM morre ao colidir com barreira e ser arremessado de moto em Manacapuru; veja vídeo",
+   "url": "https://www.portaldoholanda.com.br/amazonas/pm-morre-ao-colidir-com-barreira-e-ser-arremessado-de-moto-em-manacapuru-veja-video",
+   "data": "2026-12-27T08:49-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "g1 Amazonas",
+   "titulo": "Homem é preso por importunar sexualmente três profissionais de saúde durante plantão de Natal no AM",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/27/homem-e-preso-por-importunar-sexualmente-tres-profissionais-de-saude-durante-plantao-de-natal-no-am.ghtml",
+   "data": "2026-12-27T08:40-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Idoso é preso por importunar três profissionais de saúde em Itapiranga",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/idoso-preso-importunacao-profissionais-saude-itapiranga-am",
+   "data": "2026-12-27T08:39-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "INSS concede mais de 1 milhão de benefícios assistenciais neste ano",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/27/inss-concede-beneficios-assistenciais",
+   "data": "2026-12-27T08:14-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Além das festas",
+   "url": "https://www.acritica.com/colunas/roberio-braga/opiniao/alem-das-festas",
+   "data": "2026-12-27T08:04-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Tabatinga (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tabatinga-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para São Gabriel da Cachoeira (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-gabriel-da-cachoeira-am-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para São Sebastião do Uatumã (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-sebastiao-do-uatuma-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Silves (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-silves-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Tefé (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tefe-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para São Paulo de Olivença (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-sao-paulo-de-olivenca-am-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Santo Antônio do Içá (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santo-antonio-do-ica-am-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Urucurituba (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-urucurituba-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Manaquiri (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-manaquiri-am-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Presidente Figueiredo (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-presidente-figueiredo-am-ceu-nublado-com-possibilidade-de-garoa-o-dia-todo-a-noite-ocorrem-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Novo Aripuanã (AM): Sol com aumento de nuvens ao longo do dia; à noite ocorrem pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-novo-aripuana-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Santa Isabel do Rio Negro (AM): Sol e muitas nuvens de manhã, com chuva; à tarde, céu nublado com possibilidade de garoa, à noite o tempo abre",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santa-isabel-do-rio-negro-am-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Urucará (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-urucara-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Tapauá (AM): Sol e muitas nuvens de manhã, com chuva; à tarde, céu nublado com possibilidade de garoa, à noite o tempo abre",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tapaua-am-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Uarini (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-uarini-am-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Iranduba (AM): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-iranduba-am-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Rio Preto da Eva (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-rio-preto-da-eva-am-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Tonantins (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-tonantins-am-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Pauini (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-pauini-am-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Manicoré (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-manicore-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Manacapuru (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-manacapuru-am-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Novo Airão (AM): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-novo-airao-am-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Lábrea (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-labrea-am-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Coari (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-coari-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Borba (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-borba-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Fonte Boa (AM): Sol, com pancadas de chuva de manhã e muitas nuvens à tarde; à noite, tempo firme",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-fonte-boa-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Autazes (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-autazes-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Japurá (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-japura-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Itapiranga (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-itapiranga-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Parintins (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-parintins-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Envira (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-envira-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Ipixuna (AM): Sol com muitas nuvens a nublado com chuva de manhã; tarde e noite com temporal",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-ipixuna-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Jutaí (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-jutai-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Itamarati (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-itamarati-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Maués (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-maues-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Maraã (AM): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-maraa-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Nhamundá (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-nhamunda-am-sol-e-muitas-nuvens-de-manha-com-chuva-a-tarde-ceu-nublado-com-possibilidade-de-garoa-a-noite-o-tempo-abre.ghtml",
+   "data": "2026-12-27T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Careiro (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-careiro-am-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Juruá (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-jurua-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Nova Olinda do Norte (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-nova-olinda-do-norte-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Caapiranga (AM): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-caapiranga-am-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Eirunepé (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-eirunepe-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Guajará (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-guajara-am-sol-com-aumento-de-nuvens-e-pancadas-de-chuva-no-fim-da-manha-e-a-tarde-a-noite-temporal.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Itacoatiara (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-itacoatiara-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Canutama (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-canutama-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Carauari (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-carauari-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Boa Vista do Ramos (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-boa-vista-do-ramos-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Beruri (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-beruri-am-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Amaturá (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-amatura-am-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Humaitá (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-humaita-am-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Benjamin Constant (AM): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-benjamin-constant-am-ceu-nublado-com-possibilidade-de-garoa-de-manha-a-tarde-o-sol-aparece-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Careiro da Várzea (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-careiro-da-varzea-am-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Barreirinha (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-barreirinha-am-sol-com-pancadas-de-chuva-de-manha-e-muitas-nuvens-a-tarde-a-noite-tempo-firme.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Codajás (AM): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-codajas-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Anori (AM): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-anori-am-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Anamã (AM): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-anama-am-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Boca do Acre (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-boca-do-acre-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Barcelos (AM): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-barcelos-am-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Apuí (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-apui-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Alvarães (AM): Sol com muitas nuvens; pancadas de chuva pela manhã e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-alvaraes-am-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Atalaia do Norte (AM): Sol o dia todo; pancadas de chuva de manhã e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-atalaia-do-norte-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-27T00:02-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Palmeirenses Gómez e Flaco disputam Rei da America com Messi e Paredes",
+   "url": "https://www.acritica.com/esportes/palmeirenses-gomez-e-flaco-disputam-rei-da-america-com-messi-e-paredes",
+   "data": "2026-12-26T20:56-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Holanda",
+   "titulo": "Moradores encontram crânio humano em igarapé no Jorge Teixeira",
+   "url": "https://www.portaldoholanda.com.br/amazonas/moradores-encontram-cranio-humano-em-igarape-no-jorge-teixeira",
+   "data": "2026-12-26T19:32-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Prévia da inflação acelera neste mês e faz ano fechar em 5,08%",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/26/previa-inflacao-acelera-dezembro",
+   "data": "2026-12-26T18:00-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Lula anuncia Kassab em Cidades, e Fátima Bezerra na pasta de Mulheres",
+   "url": "https://www.acritica.com/politica/lula-anuncia-kassab-em-cidades-e-fatima-bezerra-na-pasta-de-mulheres",
+   "data": "2026-12-26T17:35-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Amazonas Atual",
+   "titulo": "Homem é preso por importunar sexualmente três profissionais de saúde em Itapiranga",
+   "url": "https://amazonasatual.com.br/homem-e-preso-por-importunar-sexualmente-tres-profissionais-de-saude-em-itapiranga",
+   "data": "2026-12-26T16:58-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "PM morre após colidir moto contra barreira de ferro em Manacapuru",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/26/pm-morre-acidente-motocicleta-barreira-ferro-manacapuru",
+   "data": "2026-12-26T16:54-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Caso Master: Fachin dá prazo de 5 dias para Mendonça rebater PGR",
+   "url": "https://www.acritica.com/geral/caso-master-fachin-da-prazo-de-5-dias-para-mendonca-rebater-pgr",
+   "data": "2026-12-26T16:36-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Lula anuncia Fátima Bezerra na pasta de Mulheres e Kassab em Cidades",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/26/lula-anuncia-fatima-bezerra-na-pasta-de-mulheres-e-kassab-em-cidades",
+   "data": "2026-12-26T16:23-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Palmeirenses Flaco e Gómez disputam prêmio Rei da América",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/26/palmeirenses-flaco-e-gomez-disputam-premio-rei-da-america",
+   "data": "2026-12-26T16:12-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Nova linhagem da Covid-19 se espalha pelo Brasil, aponta Fiocruz",
+   "url": "https://www.acritica.com/geral/nova-linhagem-da-covid-19-se-espalha-pelo-brasil-aponta-fiocruz",
+   "data": "2026-12-26T15:29-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Licença-paternidade será ampliada gradualmente para até 20 dias",
+   "url": "https://www.acritica.com/geral/licenca-paternidade-sera-ampliada-gradualmente-para-ate-20-dias",
+   "data": "2026-12-26T15:29-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Onda de calor atinge 16 estados e o DF com alerta de perigo do Inmet",
+   "url": "https://www.acritica.com/geral/onda-de-calor-atinge-16-estados-e-o-df-com-alerta-de-perigo-do-inmet",
+   "data": "2026-12-26T15:29-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "O meu Natal",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/26/o-meu-natal-7",
+   "data": "2026-12-26T15:19-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "g1 Amazonas",
+   "titulo": "Policial militar morre após bater moto em grade de redução de velocidade em Manacapuru",
+   "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/26/policial-militar-fica-gravemente-ferido-apos-bater-moto-em-grade-de-reducao-de-velocidade-em-manacapuru.ghtml",
+   "data": "2026-12-26T14:41-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Planos Safras garantem R$ 310 bilhões à agricultura desde 2023",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/26/planos-safras-agricultura-familiar",
+   "data": "2026-12-26T13:30-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Portal do Marcos Santos",
+   "titulo": "Governo investirá R$ 1 bi em supercomputador de inteligência artificial",
+   "url": "https://www.portalmarcossantos.com.br/2026/12/26/governo-investimento-supercomputador-inteligencia-artificial",
+   "data": "2026-12-26T13:00-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Lula confirma Kassab e Fátima Bezerra no quarto mandato. Veja os escolhidos",
+   "url": "https://amazonasatual.com.br/lula-confirma-kassab-e-fatima-bezerra-no-quarto-mandato-veja-os-escolhidos",
+   "data": "2026-12-26T12:53-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Lula confirma Kassab e Fátima Bezerra para ministérios em 2027",
+   "url": "https://www.acritica.com/politica/lula-confirma-kassab-e-fatima-bezerra-para-ministerios-em-2027",
+   "data": "2026-12-26T12:50-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Após quase cinco décadas, Roupa Nova anuncia despedida dos palcos",
+   "url": "https://www.acritica.com/entretenimento/apos-quase-cinco-decadas-roupa-nova-anuncia-despedida-dos-palcos",
+   "data": "2026-12-26T11:47-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "A Crítica",
+   "titulo": "Policial militar de 32 anos morre em acidente grave em Manacapuru",
+   "url": "https://www.acritica.com/policia/policial-militar-de-32-anos-morre-em-acidente-grave-em-manacapuru",
+   "data": "2026-12-26T11:35-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Amazonas Atual",
+   "titulo": "Policial militar morre em acidente de trânsito em Manacapuru",
+   "url": "https://amazonasatual.com.br/policial-militar-morre-em-acidente-de-transito-em-manacapuru",
+   "data": "2026-12-26T11:32-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Leis de 2026 ampliam proteção às mulheres e tipificam vicaricídio",
+   "url": "https://www.acritica.com/geral/leis-de-2026-ampliam-protecao-as-mulheres-e-tipificam-vicaricidio",
+   "data": "2026-12-26T11:22-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Lei municipal proíbe apostas com dinheiro de auxílio-aluguel",
+   "url": "https://amazonasatual.com.br/lei-municipal-proibe-apostas-com-dinheiro-de-auxilio-aluguel",
+   "data": "2026-12-26T11:19-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Empresa de ônibus é condenada a indenizar motociclista em R$ 15,9 mil",
+   "url": "https://amazonasatual.com.br/empresa-de-onibus-e-condenada-a-indenizar-motociclista-em-r-159-mil",
+   "data": "2026-12-26T11:15-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Cristificar-se",
+   "url": "https://www.acritica.com/colunas/julio-antonio-lopes/opiniao/cristificar-se",
+   "data": "2026-12-26T10:30-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Diário da Capital",
+   "titulo": "Brasileira com surdocegueira total conquista título inédito de mestra na América Latina",
+   "url": "https://diariodacapital.com/materias/brasileira-com-surdocegueira-total-conquista-titulo-inedito-de-mestra-na-america-latina",
+   "data": "2026-12-26T10:28-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Diário da Capital",
+   "titulo": "Psicóloga esfaqueada na véspera de Natal se pronuncia após cirurgia em Manaus",
+   "url": "https://diariodacapital.com/materias/psicologa-esfaqueada-na-vespera-de-natal-se-pronuncia-apos-cirurgia-em-manaus",
+   "data": "2026-12-26T10:18-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "A Crítica",
+   "titulo": "Incêndio em casa de repouso deixa 14 mortos em Porto Belo (SC)",
+   "url": "https://www.acritica.com/geral/incendio-em-casa-de-repouso-deixa-14-mortos-em-porto-belo-sc",
+   "data": "2026-12-26T10:11-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Roupa Nova encerra atividades nos palcos após 46 anos de carreira",
+   "url": "https://amazonasatual.com.br/roupa-nova-encerra-atividades-nos-palcos-apos-46-anos-de-carreira",
+   "data": "2026-12-26T10:06-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "A Crítica",
+   "titulo": "Ataque a tiros mata jovem e fere bebê e idosa em Tabatinga",
+   "url": "https://www.acritica.com/policia/ataque-a-tiros-mata-jovem-e-fere-bebe-e-idosa-em-tabatinga",
+   "data": "2026-12-26T10:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "violência ou morte",
+   "fonte": "Portal do Holanda",
+   "titulo": "Motociclista de 20 anos morre em queda às margens da AM-352",
+   "url": "https://www.portaldoholanda.com.br/amazonas/motociclista-de-20-anos-morre-em-queda-as-margens-da-am-352",
+   "data": "2026-12-26T09:55-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "sem ligação com o Amazonas",
+   "fonte": "Amazonas Atual",
+   "titulo": "Incêndio em lar de idosos deixa ao menos 14 mortos em Santa Catarina",
+   "url": "https://amazonasatual.com.br/incendio-em-lar-de-idosos-deixa-ao-menos-14-mortos-em-santa-catarina",
+   "data": "2026-12-26T08:34-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Tabatinga (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-tabatinga-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Silves (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-silves-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Tefé (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-tefe-am-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para São Gabriel da Cachoeira (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-gabriel-da-cachoeira-am-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Urucurituba (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-urucurituba-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Tapauá (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-tapaua-am-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Urucará (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-urucara-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Lábrea (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-labrea-am-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para São Sebastião do Uatumã (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-sao-sebastiao-do-uatuma-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Tonantins (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-tonantins-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Pauini (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-pauini-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Santo Antônio do Içá (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-santo-antonio-do-ica-am-sol-o-dia-todo-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Manacapuru (AM): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-manacapuru-am-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Itamarati (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itamarati-am-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Itapiranga (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-itapiranga-am-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Rio Preto da Eva (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-rio-preto-da-eva-am-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  },
+  {
+   "motivo": "previsão do tempo de outra cidade",
+   "fonte": "g1 Amazonas",
+   "titulo": "Previsão do tempo hoje para Nova Olinda do Norte (AM): Sol com algumas nuvens; chove rápido durante o dia e à noite",
+   "url": "https://g1.globo.com/am/amazonas/previsao-do-tempo/noticia/2026/12/26/previsao-do-tempo-hoje-para-nova-olinda-do-norte-am-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
+   "data": "2026-12-26T00:03-04:00",
+   "marcas": []
+  }
+ ]
+}

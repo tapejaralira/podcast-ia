@@ -53,6 +53,7 @@ Detalhes e resultados em `docs/estudo/13-linha-editorial.md`, seção 8.
 
 ## Mapa do repositório
 
+- `fluxo/` — código novo: `capturar.py` (notícias) e `conferir.py` (roteiro pronto para voz). `edicoes/AAAA-MM-DD/` — resultado de cada edição.
 - `docs/estudo/` — estudo vivo (fonte da verdade do planejamento). `STATUS.md` é o ponto de entrada.
 - `docs/*.md` (fora de `estudo/`) — documentação antiga; considerar obsoleta até revisão.
 - `src/`, `web-interface/`, `data/`, `assets/` — projeto antigo (referência).

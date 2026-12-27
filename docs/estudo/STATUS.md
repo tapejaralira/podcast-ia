@@ -3,6 +3,7 @@
 > Primeiro arquivo a ler em toda sessão nova. Atualizar ao encerrar cada sessão. Manter curto: o detalhe vive nos arquivos 01–09.
 
 **Última atualização:** 2026-12-27
+**Em andamento (27/12):** captura e conferência prontas em `fluxo/`; mudança para repositório novo e privado (D02); depois agendar a captura de domingo a sexta às 23h (D37).
 **Editorial:** `13-linha-editorial.md` v0.6 (fontes fixas no CLAUDE.md); primeiro boletim de teste achado satisfatório pelo Tap; D37 (seg–sáb, captura 23h, publicação 5h) aguarda aval.
 **Novo rumo (D36, proposta):** fluxo na nuvem com tarefa agendada do Claude Code; ver `12-arquitetura-nuvem.md`. T1 feito: g1, Holanda e A Crítica respondem da nuvem; D24am recusa. Voz do Gemini tem nível gratuito na API (preço oficial conferido). Próximo: Teste 9 e primeira chamada à API de voz (falta a chave do Tap).
 **PRIORIDADE ATUAL (D33): sprint de TTS (`11-sprint-tts.md`), banco de teste em `experimentos/tts/banco-de-teste.md`.**

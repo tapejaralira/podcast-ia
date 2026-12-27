@@ -23,6 +23,7 @@ Cada arquivo responde a uma pergunta. A ordem importa: não avançamos para a pr
 | 10 | [nivel-0-e-plano-de-testes](10-nivel-0-e-plano-de-testes.md) | Qual o primeiro episódio mínimo e como testamos cada decisão? | rascunho |
 | 12 | [arquitetura-nuvem](12-arquitetura-nuvem.md) | Dá para rodar tudo na nuvem com o Claude Code? | proposta |
 | 13 | [linha-editorial](13-linha-editorial.md) | Quais regras o boletim segue? | v0.6, em teste |
+| 14 | [roteiro-e-audio](14-roteiro-e-audio.md) | Como o roteiro vira voz e episódio? | proposta |
 
 ## Regras de trabalho
 

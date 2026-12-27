@@ -5,7 +5,7 @@ Formato: **ID · data · decisão** — contexto, opções, escolha, motivo.
 | ID | Data | Decisão | Status |
 |----|------|---------|--------|
 | D01 | 2026-11-11 | Estudo documentado em `docs/estudo/`, versionado no repositório | adotada |
-| D02 | — | Refatorar o repo atual vs. recomeçar | pendente (após 01–06) |
+| D02 | 2026-12-27 | **Recomeçar do zero em repositório novo e privado**, só com o fluxo novo; este fica como arquivo da versão antiga. O atual é público, o que não serve para guardar texto de matéria | adotada (OK do Tap) |
 | D03 | — | Provedor de voz | pendente (04) |
 | D04 | — | Provedor de LLM e estratégia em camadas | pendente (04) |
 | D05 | — | Onde publicar o feed | pendente (04) |
@@ -40,7 +40,7 @@ Formato: **ID · data · decisão** — contexto, opções, escolha, motivo.
 | D34 | 2026-11-11 | **Marcas de expressão no roteiro (hipótese de trabalho):** vocabulário curto e fixo (as marcas validadas em teste), no máximo 1 a cada 2–3 falas, só em reações/pontes, nunca dentro dos fatos; a checagem de fatos ignora as marcas; ligada aos 3 humores (D09). Depende do resultado do Teste 7 | proposta |
 | D35 | 2026-11-11 | **Regras de escrita para diálogo com marcas (a validar no Teste 8):** (1) nunca começar uma fala com marca; usar no meio ou no fim; (2) cada fala reage ao que o outro acabou de dizer (retoma, pergunta, completa); (3) falas maiores com ritmo interno, em vez de revezamento de frases soltas | proposta |
 | D36 | 2026-12-27 | **Rodar na nuvem com tarefa agendada do Claude Code**: Claude escreve o roteiro pela assinatura; scripts coletam, geram voz (Gemini) e montam. `claude -p` no Windows é plano B. Substituiria D25 (ver 12) | proposta |
-| D37 | 2026-12-27 | **Edições de segunda a sábado; captura às 23h da véspera, publicação às 5h (Manaus)**; fluxo de ponta a ponta sem intervenção, com aprovação do Tap só nos primeiros episódios. Mudaria D27 e D31. Medição em 13 | proposta |
+| D37 | 2026-12-27 | **Edições de segunda a sábado; captura às 23h da véspera, publicação às 5h (Manaus)**; fluxo de ponta a ponta sem intervenção, com aprovação do Tap só nos primeiros episódios. Mudaria D27 e D31. Medição em 13 | adotada (OK do Tap) |
 | D38 | 2026-12-27 | **Linha editorial viva em `13-linha-editorial.md`**, versionada e ajustada a cada teste | adotada |
 | D39 | 2026-12-27 | **Fontes e fallback fixos no `CLAUDE.md`**: 403 não se insiste, busca-se o fato em outro portal; D24am e Google News fora porque proíbem o Claude; trecho de busca é pauta, não fonte | adotada (pedido do Tap); exclusão do Google News a confirmar |
 | D40 | 2026-12-27 | **Áudio gerado, episódio fechado**: sem correções no episódio do dia. Checagens e aprovação no texto, antes da voz; depois, só checagem técnica do áudio; erro descoberto vai para a edição seguinte | adotada (pedido do Tap) |
@@ -48,3 +48,4 @@ Formato: **ID · data · decisão** — contexto, opções, escolha, motivo.
 | D42 | 2026-12-27 | **Checagem de fatos e fontes automática desde o início** (script + segunda leitura pelo Claude; notícia reprovada sai). Tap revisa só o texto final, buscando o que soe esquisito na voz, e só nos primeiros episódios. Antecipa a D22 | adotada (pedido do Tap); 6 edições sem correção é sugestão |
 | D43 | 2026-12-27 | **Contagem de downloads (OP3, painel) adiada**; foco em fazer o fluxo funcionar, começando pela captura. Lembrar: o OP3 só conta a partir do dia em que é instalado | adotada |
 | D44 | 2026-12-27 | **Assunto em andamento pode aparecer em edições seguidas**, se houver fato novo ou se ainda afetar o ouvinte. Só é barrada a mesma matéria ou informação já contada | adotada (pedido do Tap) |
+| D45 | 2026-12-27 | **Roteiro como lista de partes** (blocos de conversa e sons); um arquivo de voz por bloco; edição em três degraus. Ver 14 | proposta |

@@ -91,3 +91,5 @@ update-*.js
 **/*.backup
 **/.*~
 **/#*#
+# Texto integral das matérias (repositório público)
+edicoes/*/textos.json
