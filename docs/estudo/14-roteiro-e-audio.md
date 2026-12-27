@@ -25,6 +25,21 @@ Exemplo real: `edicoes/2026-12-28/roteiro.json`; versão de leitura em `roteiro.
 
 Regras: no máximo em metade das trocas; dizer algo sobre o que vem, em vez de fórmula ("vamos à próxima notícia"); não repetir a expressão no episódio nem copiar a da edição anterior; nunca no fim e no começo da mesma troca. O script avisa quando uma expressão se repete.
 
+## Variação, para não soar programado (pedido do Tap)
+
+`fluxo/sortear.py` define a dinâmica de cada edição antes da escrita e evita o que saiu nas anteriores:
+
+- quem puxa cada conversa (nunca três seguidas a mesma pessoa);
+- o jeito da conversa, entre oito: conta e reage, pergunta, dividida, começa pelo efeito, pelo número, dúvida, causo, relâmpago;
+- o tamanho (de 2 a 8 falas) e quantas reações sobrepostas, inclusive nenhuma;
+- como abre, como cumprimenta, como se despede e onde há passagem falada.
+
+**É direção, não regra: se a notícia pedir outra coisa, a notícia ganha.** Informar certo vem antes de variar (D12). Notícia séria não recebe causo nem relâmpago.
+
+`fluxo/conferir.py` avisa quando uma frase curta se repete no episódio ou já saiu nas últimas cinco edições (o "que massa, né?" da versão antiga).
+
+Simulação de 60 edições com 5 conversas: 60 combinações diferentes, nenhuma repetindo na mesma posição o jeito do dia anterior. Isso mostra variedade de estrutura; se soa espontâneo, só ouvindo vários dias seguidos.
+
 ## Um arquivo, três resultados
 
 O Claude escreve `roteiro.json` uma vez, já com título, chamada e um resumo por notícia. Dele saem a voz, a montagem e a descrição. Tudo fecha junto, antes do áudio (D40).
@@ -57,7 +72,7 @@ Sons necessários: vinheta de abertura com trilha que possa seguir por baixo, v�
 ## Do roteiro ao episódio
 
 1. Captura: `fluxo/capturar.py` (feito).
-2. Roteiro: Claude.
+2. Roteiro: `fluxo/sortear.py` dá a dinâmica (feito); Claude escolhe e escreve.
 3. Conferência, descrição e lista de montagem: `fluxo/conferir.py` (feito) + segunda leitura dos fatos pelo Claude.
 4. Voz: um arquivo por trecho (a fazer).
 5. Montagem com ffmpeg (a fazer).

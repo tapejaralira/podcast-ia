@@ -74,6 +74,16 @@ def conferir(r):
     return erros, avisos
 
 
+def vicios(r, anteriores):
+    """Frases que o ouvinte já ouviu: repetidas dentro do episódio ou nas últimas edições."""
+    def frases(x):
+        t = [re.sub(r"<[^>]+>|\|[^|]*\|", " ", f["texto"]).lower() for b in x["blocos"] for f in b["falas"]]
+        return [" ".join(re.findall(r"\w+", s)) for f in t for s in re.split(r"[.!?]", f) if 2 <= len(re.findall(r"\w+", s)) <= 9]
+    hoje, passadas = frases(r), {f for a in anteriores for f in frases(a)}
+    return ([f"frase repetida no episódio: '{f}'" for f in sorted(set(hoje)) if hoje.count(f) > 1]
+            + [f"frase já usada em edição recente: '{f}'" for f in sorted(set(hoje) & passadas)])
+
+
 def trechos(r):
     """Agrupa os blocos em arquivos de voz: assunto ligado (gancho) fica no mesmo arquivo do anterior."""
     T = []
@@ -130,6 +140,8 @@ if __name__ == "__main__":
     arq = Path(sys.argv[1])
     r = json.loads(arq.read_text())
     erros, avisos = conferir(r)
+    outras = sorted(p for p in arq.resolve().parent.parent.glob("*/roteiro.json") if p.parent.name < r["edicao"])[-5:]
+    avisos += vicios(r, [json.loads(p.read_text()) for p in outras])
     arq.with_suffix(".md").write_text(leitura(r))
     for t, itens in (("ERRO", erros), ("aviso", avisos)):
         for i in itens:
