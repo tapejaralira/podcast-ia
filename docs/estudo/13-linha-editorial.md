@@ -74,7 +74,7 @@ Média de matérias por dia:
 | Portal do Holanda | 18 | 12,8 | 13,2 |
 | A Crítica | 48 | 29 | 22 |
 
-A Crítica teve só um fim de semana e meio na amostra; tratar como indício.
+A Crítica teve só dois fins de semana na amostra; tratar como indício.
 
 **Leitura:** às 21h o dia está quase todo publicado. Capturar às 5h pega o mesmo dia mais o que saiu de madrugada, e deixa 2h30 para gerar, conferir e refazer. O domingo rende perto de metade de um dia útil.
 
