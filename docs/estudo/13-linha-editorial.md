@@ -1,4 +1,4 @@
-# 13 — Linha editorial (v0.2, em teste)
+# 13 — Linha editorial (v0.3, em teste)
 
 Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para o histórico, no fim. Quando houver conflito com o arquivo 01, vale este.
 
@@ -54,7 +54,13 @@ Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para 
 
 ## 7. Periodicidade e horário (proposta, D37)
 
-**Segunda a sábado. Captura às 5h, publicação às 7h30 (Manaus).** A de segunda cobre de sábado às 5h até segunda às 5h.
+**Edições de segunda a sábado. Captura às 23h da véspera, episódio pronto por volta da meia-noite, publicação às 5h (Manaus).** As capturas rodam de domingo a sexta. A de domingo à noite cobre desde sexta às 23h.
+
+- **Por que 23h:** entre 23h e 5h saem em média 1,3 matéria por noite, somando os três portais (4,9 a partir das 21h; 2,4 a partir das 22h; 0,6 a partir da meia-noite).
+- **Por que 5h:** fica disponível antes dos deslocamentos. O Spotify registrou picos no Brasil às 8h e às 17h em dias úteis ([Canaltech](https://canaltech.com.br/entretenimento/audiencia-de-podcasts-e-35x-maior-nos-dias-uteis-revela-spotify-269493/)); uma análise da Megaphone apontou 5h como bom horário nos EUA ([RAIN](https://rainnews.com/luke-riley-what-time-should-you-publish-your-podcast/)). Indícios, não dados do Bubuia.
+- **Texto:** "hoje" é o dia da publicação, não o da captura.
+- **Fase de revisão:** o Tap aprova entre a meia-noite e as 5h ou ao acordar; sem aprovação, não publica.
+- **Limite:** um fato grave de madrugada só entra na edição seguinte.
 
 ### Medição (27/12/2026)
 
@@ -76,7 +82,7 @@ Média de matérias por dia:
 
 A Crítica teve só dois fins de semana na amostra; tratar como indício.
 
-**Leitura:** às 21h o dia está quase todo publicado. Capturar às 5h pega o mesmo dia mais o que saiu de madrugada, e deixa 2h30 para gerar, conferir e refazer. O domingo rende perto de metade de um dia útil.
+**Leitura:** às 23h o dia está praticamente todo publicado. O domingo rende perto de metade de um dia útil.
 
 ## 8. Fontes: resultado do teste (nuvem, 27/12/2026)
 
@@ -103,6 +109,7 @@ Sem fonte oficial direta para os desligamentos de energia; por ora vêm do Porta
 
 ## Histórico
 
+- **v0.3 (27/12/2026):** captura passa de 5h para 23h e publicação de 7h30 para 5h (proposta).
 - **v0.2 (27/12/2026):** lista fixa de fontes e regra de fallback, a pedido do Tap, com o resultado dos testes.
 
 - **v0.1 (27/12/2026):** primeira versão, com as regras enviadas pelo Tap e o que se aprendeu no primeiro teste.

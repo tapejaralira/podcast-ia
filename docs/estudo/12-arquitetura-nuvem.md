@@ -26,7 +26,7 @@ Viável em princípio. Peça central: **tarefa agendada do Claude Code na nuvem*
 
 ## Fluxo proposto
 
-1. **~5h (Manaus):** tarefa agendada começa. Folga para refazer antes das 7h30.
+1. **23h (Manaus), na véspera:** tarefa agendada começa; publicação às 5h (ver 13).
 2. **Coleta (script):** RSS e páginas dos portais, `visto_em`, duplicatas, data (D32). Item sem data confirmada não entra como "de hoje".
 3. **Complemento (busca do Claude):** só para lacunas; exige URL e data confirmadas.
 4. **Seleção e roteiro (Claude, assinatura):** briefing com fatos e fontes, depois diálogo por bloco (D11, D12, D35).
