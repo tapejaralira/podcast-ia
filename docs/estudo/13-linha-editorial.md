@@ -1,4 +1,4 @@
-# 13 — Linha editorial (v0.4, em teste)
+# 13 — Linha editorial (v0.5, em teste)
 
 Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para o histórico, no fim. Quando houver conflito com o arquivo 01, vale este.
 
@@ -60,7 +60,7 @@ Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para 
 - **Por que 5h:** fica disponível antes dos deslocamentos. O Spotify registrou picos no Brasil às 8h e às 17h em dias úteis ([Canaltech](https://canaltech.com.br/entretenimento/audiencia-de-podcasts-e-35x-maior-nos-dias-uteis-revela-spotify-269493/)); uma análise da Megaphone apontou 5h como bom horário nos EUA ([RAIN](https://rainnews.com/luke-riley-what-time-should-you-publish-your-podcast/)). Indícios, não dados do Bubuia.
 - **Texto:** "hoje" é o dia da publicação, não o da captura.
 - **Áudio gerado, episódio fechado (D40):** nenhuma notícia ou correção entra depois. Toda checagem acontece no texto, antes da voz.
-- **Fase de revisão:** o Tap aprova o **texto**, antes de gerar a voz.
+- **Fase de revisão:** o Tap lê o **texto final**, antes de gerar a voz, só para ver o que soa esquisito ao ser lido (D42). Fatos e fontes são conferidos automaticamente.
 - **Depois do áudio:** só checagem técnica (duração, cortes, volume). Com defeito, gera de novo o mesmo texto; se não resolver, não publica.
 - **Erro descoberto depois:** correção na edição seguinte.
 - **Limite:** um fato grave de madrugada só entra na edição seguinte.
@@ -110,7 +110,33 @@ A lista em vigor fica no `CLAUDE.md`. Teste por script; a ferramenta `WebFetch` 
 
 Sem fonte oficial direta para os desligamentos de energia; por ora vêm do Portal do Holanda.
 
+## 9. Checagem automática (D42)
+
+Roda sempre, antes da voz, sem depender do Tap.
+
+**Fatos e fontes**
+1. Cada notícia guarda link, data e os trechos da fonte que sustentam o texto.
+2. Script: nomes, números e datas do texto precisam existir nesses trechos; matéria fora da janela ou já usada é barrada.
+3. Segunda leitura pelo Claude, sem ver como o texto foi escrito: compara cada afirmação com a fonte (exagero, previsão dita como fato, acusação sem resposta do citado).
+4. Reprovou: reescreve o trecho, no máximo 2 vezes. Reprovou de novo: **a notícia sai** e o motivo fica registrado.
+5. Se sobrarem menos notícias que o mínimo (a definir), não gera episódio e avisa.
+
+**Leitura em voz alta**
+Procurar algarismos, siglas sem regra, links, símbolos, abreviações, parênteses, frase longa demais e palavra fora do dicionário de pronúncia.
+
+**O que o Tap corrigir vira regra** aqui ou no dicionário, para não se repetir.
+
+**Fim da revisão (sugestão):** 6 edições seguidas, uma semana inteira, sem correção. Se voltar a aparecer erro, a revisão volta.
+
+### Dicionário de pronúncia
+
+| Escrita | Como ler |
+|---|---|
+| g1 | g um |
+
 ## Histórico
+
+- **v0.5 (27/12/2026):** checagem de fatos e fontes 100% automática; Tap revisa só a leitura do texto, nos primeiros episódios.
 
 - **v0.4 (27/12/2026):** áudio gerado fecha o episódio; revisão passa a ser no texto.
 - **v0.3 (27/12/2026):** captura passa de 5h para 23h e publicação de 7h30 para 5h (proposta).
