@@ -1,4 +1,4 @@
-# 13 — Linha editorial (v0.5, em teste)
+# 13 — Linha editorial (v0.6, em teste)
 
 Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para o histórico, no fim. Quando houver conflito com o arquivo 01, vale este.
 
@@ -49,7 +49,12 @@ Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para 
 ## 6. Janela de notícias
 
 - Cada edição cobre **da última captura bem-sucedida até agora** (D32), por fonte.
-- Notícia já usada não volta, a não ser que haja fato novo, dito como atualização.
+- **Assunto pode voltar; matéria repetida, não (D44).** O que é barrado é o mesmo link ou a mesma informação já contada, inclusive em outro portal.
+- **Assunto em andamento** (queimada, seca, greve, falta de água) volta em quantas edições precisar, desde que haja:
+  - fato novo: número, decisão, desdobramento, novo local; ou
+  - situação que ainda afeta o ouvinte hoje, em menção curta.
+- Ao voltar, começar pela novidade e lembrar o contexto em uma frase, sem recontar tudo.
+- O sistema guarda, por assunto, o que já foi dito e em que edição. Na dúvida se há novidade, a matéria segue para a lista marcada como "continuação", e quem escolhe é o Claude.
 - Sem edição num dia, a seguinte cobre o buraco sozinha.
 
 ## 7. Periodicidade e horário (proposta, D37)
@@ -116,7 +121,7 @@ Roda sempre, antes da voz, sem depender do Tap.
 
 **Fatos e fontes**
 1. Cada notícia guarda link, data e os trechos da fonte que sustentam o texto.
-2. Script: nomes, números e datas do texto precisam existir nesses trechos; matéria fora da janela ou já usada é barrada.
+2. Script: nomes, números e datas do texto precisam existir nesses trechos; matéria fora da janela ou com o mesmo link já usado é barrada.
 3. Segunda leitura pelo Claude, sem ver como o texto foi escrito: compara cada afirmação com a fonte (exagero, previsão dita como fato, acusação sem resposta do citado).
 4. Reprovou: reescreve o trecho, no máximo 2 vezes. Reprovou de novo: **a notícia sai** e o motivo fica registrado.
 5. Se sobrarem menos notícias que o mínimo (a definir), não gera episódio e avisa.
@@ -136,6 +141,7 @@ Procurar algarismos, siglas sem regra, links, símbolos, abreviações, parênte
 
 ## Histórico
 
+- **v0.6 (27/12/2026):** assunto em andamento pode aparecer em várias edições seguidas; só a informação repetida é barrada.
 - **v0.5 (27/12/2026):** checagem de fatos e fontes 100% automática; Tap revisa só a leitura do texto, nos primeiros episódios.
 
 - **v0.4 (27/12/2026):** áudio gerado fecha o episódio; revisão passa a ser no texto.
