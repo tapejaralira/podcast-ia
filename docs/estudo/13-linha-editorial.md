@@ -1,4 +1,4 @@
-# 13 — Linha editorial (v0.3, em teste)
+# 13 — Linha editorial (v0.4, em teste)
 
 Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para o histórico, no fim. Quando houver conflito com o arquivo 01, vale este.
 
@@ -59,7 +59,10 @@ Regras usadas para escrever o boletim. Mudam a cada teste; o que mudou vai para 
 - **Por que 23h:** entre 23h e 5h saem em média 1,3 matéria por noite, somando os três portais (4,9 a partir das 21h; 2,4 a partir das 22h; 0,6 a partir da meia-noite).
 - **Por que 5h:** fica disponível antes dos deslocamentos. O Spotify registrou picos no Brasil às 8h e às 17h em dias úteis ([Canaltech](https://canaltech.com.br/entretenimento/audiencia-de-podcasts-e-35x-maior-nos-dias-uteis-revela-spotify-269493/)); uma análise da Megaphone apontou 5h como bom horário nos EUA ([RAIN](https://rainnews.com/luke-riley-what-time-should-you-publish-your-podcast/)). Indícios, não dados do Bubuia.
 - **Texto:** "hoje" é o dia da publicação, não o da captura.
-- **Fase de revisão:** o Tap aprova entre a meia-noite e as 5h ou ao acordar; sem aprovação, não publica.
+- **Áudio gerado, episódio fechado (D40):** nenhuma notícia ou correção entra depois. Toda checagem acontece no texto, antes da voz.
+- **Fase de revisão:** o Tap aprova o **texto**, antes de gerar a voz.
+- **Depois do áudio:** só checagem técnica (duração, cortes, volume). Com defeito, gera de novo o mesmo texto; se não resolver, não publica.
+- **Erro descoberto depois:** correção na edição seguinte.
 - **Limite:** um fato grave de madrugada só entra na edição seguinte.
 
 ### Medição (27/12/2026)
@@ -109,6 +112,7 @@ Sem fonte oficial direta para os desligamentos de energia; por ora vêm do Porta
 
 ## Histórico
 
+- **v0.4 (27/12/2026):** áudio gerado fecha o episódio; revisão passa a ser no texto.
 - **v0.3 (27/12/2026):** captura passa de 5h para 23h e publicação de 7h30 para 5h (proposta).
 - **v0.2 (27/12/2026):** lista fixa de fontes e regra de fallback, a pedido do Tap, com o resultado dos testes.
 

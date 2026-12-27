@@ -43,3 +43,4 @@ Formato: **ID · data · decisão** — contexto, opções, escolha, motivo.
 | D37 | 2026-12-27 | **Edições de segunda a sábado; captura às 23h da véspera, publicação às 5h (Manaus)**; fluxo de ponta a ponta sem intervenção, com aprovação do Tap só nos primeiros episódios. Mudaria D27 e D31. Medição em 13 | proposta |
 | D38 | 2026-12-27 | **Linha editorial viva em `13-linha-editorial.md`**, versionada e ajustada a cada teste | adotada |
 | D39 | 2026-12-27 | **Fontes e fallback fixos no `CLAUDE.md`**: 403 não se insiste, busca-se o fato em outro portal; D24am e Google News fora porque proíbem o Claude; trecho de busca é pauta, não fonte | adotada (pedido do Tap); exclusão do Google News a confirmar |
+| D40 | 2026-12-27 | **Áudio gerado, episódio fechado**: sem correções no episódio do dia. Checagens e aprovação no texto, antes da voz; depois, só checagem técnica do áudio; erro descoberto vai para a edição seguinte | adotada (pedido do Tap) |

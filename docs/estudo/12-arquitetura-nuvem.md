@@ -30,7 +30,7 @@ Viável em princípio. Peça central: **tarefa agendada do Claude Code na nuvem*
 2. **Coleta (script):** RSS e páginas dos portais, `visto_em`, duplicatas, data (D32). Item sem data confirmada não entra como "de hoje".
 3. **Complemento (busca do Claude):** só para lacunas; exige URL e data confirmadas.
 4. **Seleção e roteiro (Claude, assinatura):** briefing com fatos e fontes, depois diálogo por bloco (D11, D12, D35).
-5. **Checagem:** script confere números, nomes e datas; Claude relê contra o briefing.
+5. **Checagem:** script confere números, nomes e datas; Claude relê contra o briefing. Na fase inicial, o Tap aprova o texto aqui. Depois deste passo nada mais muda (D40).
 6. **Voz (script + API Gemini):** cada bloco inteiro, com os dois locutores, em uma chamada.
 7. **Montagem (script + ffmpeg).**
 8. **Entrega:** mp3, roteiro e descrição no Google Drive; aviso ao Tap.
