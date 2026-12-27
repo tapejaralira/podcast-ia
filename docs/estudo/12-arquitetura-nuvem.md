@@ -17,7 +17,10 @@ Viável em princípio. Peça central: **tarefa agendada do Claude Code na nuvem*
 | Chave do Gemini | fica fora da máquina ("network secret"), nunca no repositório | [docs](https://code.claude.com/docs/en/cloud-environments) |
 | API do Gemini alcançável daqui | **sim** (respondeu HTTP, sem liberar nada); geração de voz ainda não testada | teste em 27/12 |
 | ffmpeg e Python na máquina | sim | teste em 27/12 |
-| Portais de notícia | **bloqueados pela rede do ambiente** | teste em 27/12 |
+| g1 Amazonas (RSS) | **funciona**: 100 itens com data, 73 nas últimas 24 h | T1 em 27/12, rede liberada pelo Tap |
+| Portal do Holanda | **abre**; alguns horários aparecem adiantados em relação à hora de Manaus, então usar `visto_em` (D32) | T1 em 27/12 |
+| A Crítica | **abre**; em /manaus a mais recente era de 24/12 | T1 em 27/12 |
+| D24am | **recusa** (HTTP 403) e o robots.txt proíbe os robôs do Claude. **Fica fora** | T1 em 27/12 |
 | Leitura do g1 pela ferramenta WebFetch | recusada ("unable to fetch from g1.globo.com"), motivo diferente dos demais; liberar a rede pode não resolver | teste em 27/12 |
 | Busca do Claude por notícias de Manaus | útil, mas irregular: achou notícia do dia e misturou itens de 45, 115 e 790 dias | teste em 27/12 |
 
@@ -35,9 +38,22 @@ Viável em princípio. Peça central: **tarefa agendada do Claude Code na nuvem*
 
 O Google Apps Script não é necessário nesta versão.
 
-## Custo da voz (NÃO verificado na página oficial)
+## Voz: verificado na documentação oficial (27/12/2026)
 
-Fontes de terceiros ([eesel](https://www.eesel.ai/blog/gemini-3-8-flash-tts-pricing)): nível gratuito com limites menores; pago a US$ 9 por 1M tokens de áudio até 31/12/2026, dobrando em 01/01/2027. A 25 tokens/s, 10 min = 15.000 tokens: ~US$ 0,14 por episódio, ~US$ 0,27 em 2027; 22 episódios/mês = ~US$ 6 em 2027.
+Fontes: [preços](https://aistudio.google.com/docs/pricing), [geração de fala](https://aistudio.google.com/docs/speech-generation), [limites](https://aistudio.google.com/docs/rate-limits).
+
+- **Nível gratuito existe na API** para `gemini-3.8-flash-tts` e `gemini-3.8-flash-lite-tts`. No gratuito, o conteúdo pode ser usado para melhorar os produtos da Google.
+- A cota gratuita diária não está publicada nas páginas lidas; aparece no painel da conta. Conferir se cabe um episódio.
+- **Dois locutores numa única chamada**: sim, com vozes prontas. Português: suportado.
+
+| Modelo (pago) | Até 31/12/2026 | A partir de 01/01/2027 | 10 min em 2027 | 22 episódios/mês em 2027 |
+|---|---|---|---|---|
+| 3.8 Flash TTS | US$ 0,00225 por 10 s | US$ 0,0045 por 10 s | US$ 0,27 | ~US$ 6 |
+| 3.8 Flash-Lite TTS | US$ 0,0015 por 10 s | US$ 0,003 por 10 s | US$ 0,18 | ~US$ 4 |
+
+**Achado para o diálogo:** colocar a reação do ouvinte entre barras, `|aham|`, dentro da fala do outro, gera interjeição sobreposta. A documentação também recomenda escrever hesitações naturais e enxugar as instruções de estilo. É a resposta mais direta ao problema do Teste 7. Ver Teste 9.
+
+**Sotaque:** a recomendação é escolher uma voz regional da biblioteca estendida, e não pedir sotaque no estilo. No print do Tap, essa biblioteca pedia chave paga.
 
 ## Riscos
 
@@ -58,7 +74,7 @@ Fontes de terceiros ([eesel](https://www.eesel.ai/blog/gemini-3-8-flash-tts-pric
 
 ## Ordem de testes
 
-1. Portais respondem a partir da nuvem (T1).
-2. Uma chamada à API de voz com dois locutores (Teste 8).
+1. ~~Portais respondem a partir da nuvem (T1).~~ Feito em 27/12: g1, Holanda e A Crítica sim; D24am não.
+2. Uma chamada à API de voz com dois locutores (Testes 8 e 9).
 3. Um episódio completo sob comando, medindo consumo e custo.
 4. Só então agendar.

@@ -100,3 +100,26 @@ Concordo cem por cento! <laugh> Tacacá com pimenta, jambu deixando a língua fo
 
 **Observar:** a conversa soa como duas pessoas? A passagem de um bloco para o outro fica natural? As marcas no meio/fim soam melhor que no começo? O Style "conversa descontraída" muda o ritmo?
 
+## Teste 9: notícia em conversa, com interjeições sobrepostas
+
+O texto entre barras (`|aham|`) é dito pelo **outro** locutor, por cima da fala. Recurso documentado pela Google para diálogo de dois locutores. Fatos de 27/12/2026: g1 Amazonas e Diário da Capital.
+
+**Bloco 1, Tainá**
+```
+Iraí, tu passou pela Cosme Ferreira hoje? |hoje não| Ainda bem, viu, porque rompeu uma adutora lá no Coroado |eita| e a água tomou conta de parte da avenida.
+```
+
+**Bloco 2, Iraí**
+```
+Poxa, logo ali, que é caminho de meio mundo. |pois é| E deixa eu te perguntar: isso mexe com a água de quem mora por perto?
+```
+
+**Bloco 3, Tainá**
+```
+Pode mexer, sim. Segundo o g um, o abastecimento na Zona Leste pode ser afetado. |hum| A Águas de Manaus disse que a previsão era terminar o conserto ainda neste domingo.
+```
+
+**Bloco 4, Iraí**
+```
+Então fica a dica: se tu mora ali na região, |guarda água| isso, guarda uma aguinha por garantia, até normalizar.
+```
