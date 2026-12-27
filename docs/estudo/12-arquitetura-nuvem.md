@@ -78,3 +78,14 @@ Fontes: [preços](https://aistudio.google.com/docs/pricing), [geração de fala]
 2. Uma chamada à API de voz com dois locutores (Testes 8 e 9).
 3. Um episódio completo sob comando, medindo consumo e custo.
 4. Só então agendar.
+
+## Publicação sem intervenção (pesquisa de 27/12/2026)
+
+- **No feed atual (Spotify for Creators), não.** Não achei API pública de envio; há um [pedido de usuários](https://community.spotify.com/forum/en/discussion/7563093/public-creator-api-mcp-server-for-spotify-for-creators-publish-episodes-manage-shows-read-analy) para que ela exista. Só envio manual pelo site ou app, ou ferramenta não oficial que imita cliques, que descartamos por ser frágil.
+- **Caminho proposto (D41): feed próprio.** O fluxo grava o mp3 e atualiza o `feed.xml`; Spotify e os demais leem o feed sozinhos.
+- **Sem perder o programa atual:** o Spotify oferece [redirecionamento do feed](https://support.spotify.com/us/creators/article/switching-away-from-spotify-for-creators-with-a-301-redirect/) para o novo endereço. É feito pelo site, pode levar até 7 dias, e a conta antiga deve ficar ao menos uma semana depois disso. Vídeos não migram.
+- **Onde guardar os mp3 (a confirmar na fonte oficial):** Cloudflare R2, que segundo [terceiros](https://dev.to/johalputt/ghost-for-podcasting-a-data-backed-analysis-1k8m) tem 10 GB grátis e não cobra tráfego. A ~10 MB por episódio, seriam uns mil episódios.
+- **Requisito:** a hospedagem precisa aceitar download parcial (byte-range), exigido pela Apple.
+- **Ordem:** feed novo com um episódio de teste → conferir nos aplicativos → só então redirecionar o antigo. Até lá, publicação manual.
+
+Fontes lidas por resultado de busca, não na página completa.
