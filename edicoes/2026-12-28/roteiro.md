@@ -74,17 +74,16 @@ Roteiro e vozes produzidos com inteligência artificial, a partir das fontes aci
 
 ## Montagem
 
-1. voz: A1
-2. som: vinheta de abertura (a trilha dela segue baixa sob a saudação e some antes da 1ª notícia)
-3. voz: A2
-4. voz: N1
-5. pausa curta: 0,4 s, sem som
-6. voz: N2
-7. vírgula sonora
-8. voz: N3
-9. vírgula sonora, com pausa maior antes
-10. voz: N4
-11. som: trilha de encerramento entra baixa sob a despedida, sobe no fim e some
-12. voz: D1
+1. voz: A1 (um arquivo, ~22 s)
+2. som: vinheta de abertura (a trilha dela segue baixa sob a saudação)
+3. voz: A2 (um arquivo, ~20 s)
+4. som: vírgula sonora
+5. voz: N1 + N2 (um arquivo, ~62 s)
+6. som: vírgula sonora
+7. voz: N3 (um arquivo, ~49 s)
+8. som: vírgula sonora, com pausa maior antes
+9. voz: N4 (um arquivo, ~37 s)
+10. som: trilha de encerramento entra e segue baixa sob a despedida, sobe no fim e some
+11. voz: D1 (um arquivo, ~23 s)
 
 Cerca de 3.5 min de fala (530 palavras).

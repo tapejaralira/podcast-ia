@@ -1,4 +1,4 @@
-# 14 — Roteiro, som, título e descrição (proposta v2, 2026-12-27)
+# 14 — Roteiro, som, título e descrição (proposta v3, 2026-12-27)
 
 Exemplo real: `edicoes/2026-12-28/roteiro.json`; versão de leitura em `roteiro.md`.
 
@@ -7,10 +7,15 @@ Exemplo real: `edicoes/2026-12-28/roteiro.json`; versão de leitura em `roteiro.
 | Parte | Conteúdo | Blocos de voz |
 |---|---|---|
 | Abertura | efeméride; depois saudação e um gancho de uma frase | 2 |
-| Notícias | cada notícia, ou duas ligadas, é uma conversa | 1 por notícia |
+| Notícias | conversas; as ligadas entre si formam uma só | 1 por conversa |
 | Despedida | veículos do dia, aviso dos links na descrição, tchau | 1 |
 
-**Diferença em relação à ideia original:** as notícias são uma parte do programa, mas não um único arquivo de voz. Separadas, dá para pôr som entre elas e refazer só a que sair com defeito. A troca: a conversa recomeça a cada bloco. Por isso a primeira fala de cada notícia puxa o assunto anterior quando há ligação.
+**Regra do corte (observação do Tap):** só se corta a voz onde entra um som.
+
+- Notícias ligadas (`gancho`) são geradas **no mesmo arquivo de voz**, como uma conversa contínua, sem emenda.
+- Entre dois arquivos de voz há **sempre** um som. Nunca duas vozes coladas.
+- Trecho com mais de ~450 palavras (3 min) gera aviso: a voz pode perder o ritmo.
+- A troca: se um trecho sair com defeito, refaz-se o trecho todo, e não uma notícia só.
 
 ## Um arquivo, três resultados
 
@@ -26,8 +31,8 @@ O Claude só informa a `passagem`; o script decide o som.
 | Situação | Som |
 |---|---|
 | Efeméride | voz seca, sem trilha |
-| Depois da efeméride | vinheta de abertura; a trilha segue baixa sob a saudação e some antes da 1ª notícia |
-| Notícias ligadas (`gancho`) | nada: pausa de 0,4 s |
+| Depois da efeméride | vinheta de abertura; a trilha segue baixa sob a saudação e some; vírgula sonora e 1ª notícia |
+| Notícias ligadas (`gancho`) | nenhum: é a mesma gravação |
 | Troca de assunto (`corte`) | vírgula sonora |
 | De séria para leve | pausa maior, depois a vírgula |
 | Notícias | sem trilha |
@@ -46,7 +51,7 @@ Sons necessários: vinheta de abertura com trilha que possa seguir por baixo, v�
 1. Captura: `fluxo/capturar.py` (feito).
 2. Roteiro: Claude.
 3. Conferência, descrição e lista de montagem: `fluxo/conferir.py` (feito) + segunda leitura dos fatos pelo Claude.
-4. Voz: um arquivo por bloco (a fazer).
+4. Voz: um arquivo por trecho (a fazer).
 5. Montagem com ffmpeg (a fazer).
 
 ## Limites conhecidos

@@ -11,6 +11,7 @@ HUMORES = {"serio", "neutro", "leve"}
 PARTES = ["abertura", "noticias", "despedida"]
 PASSAGENS = {"corte", "gancho", "vinheta"}
 LIMITE_DESCRICAO = 4000
+LIMITE_TRECHO = 450  # ~3 min; valor inicial, ajustar depois de ouvir
 VEICULOS = {"g1.globo.com": "g1 Amazonas", "portaldoholanda": "Portal do Holanda", "acritica.com": "A Crítica",
             "portalmarcossantos": "Portal do Marcos Santos", "diariodacapital": "Diário da Capital",
             "manaus.am.gov.br": "Prefeitura de Manaus", "agenciaamazonas": "Agência Amazonas", "fvs.am": "FVS-RCP",
@@ -30,6 +31,13 @@ def conferir(r):
     citadas = {nome_da_fonte(u) for b in r["blocos"] if b["parte"] == "noticias" for u in b.get("fontes", [])}
     fim = " ".join(f["texto"] for b in r["blocos"] if b["parte"] == "despedida" for f in b["falas"]).replace("g um", "g1")
     erros += [f"despedida não cita a fonte {c}" for c in sorted(citadas) if c not in fim]
+    for a, b in zip(r["blocos"], r["blocos"][1:]):
+        if b["passagem"] == "gancho" and a["parte"] != b["parte"]:
+            erros.append(f"{b['id']}: gancho só vale dentro da mesma parte")
+    for t in trechos(r):
+        n = sum(len(f["texto"].split()) for x in t for f in x["falas"])
+        if n > LIMITE_TRECHO:
+            avisos.append(f"{t[0]['id']} a {t[-1]['id']}: {n} palavras num arquivo só; a voz pode perder o ritmo")
     for p in r["blocos"]:
         b = p["id"]
         if p["humor"] not in HUMORES or p["passagem"] not in PASSAGENS:
@@ -62,20 +70,32 @@ def conferir(r):
     return erros, avisos
 
 
-def montagem(r):
-    """Decide os sons por regra, a partir da parte e da passagem de cada bloco. A IA não escolhe som."""
-    L, ant = [], None
+def trechos(r):
+    """Agrupa os blocos em arquivos de voz: assunto ligado (gancho) fica no mesmo arquivo do anterior."""
+    T = []
     for b in r["blocos"]:
+        if T and b["passagem"] == "gancho" and T[-1][-1]["parte"] == b["parte"]:
+            T[-1].append(b)
+        else:
+            T.append([b])
+    return T
+
+
+def montagem(r):
+    """Decide os sons por regra; a IA não escolhe som. Entre dois arquivos de voz há sempre um som."""
+    L, ant = [], None
+    for t in trechos(r):
+        b = t[0]
         if b["passagem"] == "vinheta":
-            L.append("som: vinheta de abertura (a trilha dela segue baixa sob a saudação e some antes da 1ª notícia)")
+            L.append("som: vinheta de abertura (a trilha dela segue baixa sob a saudação)")
         elif ant and b["parte"] == "despedida":
-            L.append("som: trilha de encerramento entra baixa sob a despedida, sobe no fim e some")
-        elif ant and b["passagem"] == "gancho":
-            L.append("pausa curta: 0,4 s, sem som")
-        elif ant and ant["parte"] == "noticias":
-            L.append("vírgula sonora" + (", com pausa maior antes" if ant["humor"] == "serio" and b["humor"] == "leve" else ""))
-        L.append(f"voz: {b['id']}")
-        ant = b
+            L.append("som: trilha de encerramento entra e segue baixa sob a despedida, sobe no fim e some")
+        elif ant:
+            calma = ant["humor"] == "serio" and b["humor"] == "leve"
+            L.append("som: vírgula sonora" + (", com pausa maior antes" if calma else ""))
+        palavras = sum(len(f["texto"].split()) for x in t for f in x["falas"])
+        L.append(f"voz: {' + '.join(x['id'] for x in t)} (um arquivo, ~{palavras / 2.5:.0f} s)")
+        ant = t[-1]
     return L
 
 
